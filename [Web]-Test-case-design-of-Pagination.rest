@@ -1,4 +1,4 @@
-terasoluna-gfw-web/Pagination
+terasoluna-gfw-web/pagination
 ================================================================================
 org.terasoluna.gfw.web.paginationパッケージのテスト
 
