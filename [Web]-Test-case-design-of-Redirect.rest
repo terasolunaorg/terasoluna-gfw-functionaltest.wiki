@@ -74,17 +74,19 @@ Redirectのテスト
      - | 20X系
      - | RedirectStrategyを拡張して特定の外部サイトにアクセスできること。
      - * RedirectAuthenticationHandlerのBean定義のredirectToRedirectStrategyプロパティに拡張RedirectStrategyを指定する
-       * 拡張RedirectStrategyのアクセス許可外部サイトのWhite Listとして「http://egg.nttdata.co.jp」を指定する。
-       * listWithLinkInWhiteList.jspにredirectToのhidden項目を定義する。value値はログイン後遷移先URL(http://egg.nttdata.co.jp)を指定する。
+       * 拡張RedirectStrategyのアクセス許可外部サイトのWhite Listとして「http://terasolunaorg.github.io」を指定する。
+       * listWithLinkInWhiteList.jspにredirectToのhidden項目を定義する。value値はログイン後遷移先URL(http://terasolunaorg.github.io)を指定する。
        * loginWithWhiteList.jspにredirectToのhidden tagを定義する。value値はRequestから取得したredirectToを指定する。
      - * egg.nttdata.co.jpに遷移したことを確認する。
    * - | 2.2 
      - | 40X系
      - | RedirectAuthenticationHandlerを拡張して登録した特定の外部サイト以外のサイトにアクセスできないこと。
      - * RedirectAuthenticationHandlerのBean定義のredirectToRedirectStrategyプロパティに拡張RedirectStrategyを指定する
-       * 拡張RedirectStrategyのアクセス許可外部サイトのWhite Listとして「http://egg.nttdata.co.jp」を指定する。
+       * 拡張RedirectStrategyのアクセス許可外部サイトのWhite Listとして「http://terasolunaorg.github.io」を指定する。
        * listWithLinkInWhiteList.jspにredirectToのhidden項目を定義する。value値はログイン後遷移先URL(http://www.yahoo.com)を指定する。
        * loginWithWhiteList.jspにredirectToのhidden tagを定義する。value値はRequestから取得したredirectToを指定する。
        * 拡張RedirectStrategyクラスは、Requestの遷移先がWhiteListに存在しなければHTTP STATUS 403 (Forbidden)を返す実装にする。
      - * 403エラーになることを確認する。
      
+
+※インタネットに繋がらない環境やプロキシがある場合は、「http://terasolunaorg.github.io」の部分は、内部ネットワークのページに変更すること。「-Dapp.redirect.allowed.externalUrl=http://～」をAPサーバ及びseleniumのJavaVMに指定することで変更することが出来る。
