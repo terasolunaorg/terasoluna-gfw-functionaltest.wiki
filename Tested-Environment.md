@@ -1,0 +1,15 @@
+# 1.1.0.RELEASES
+
+# 1.0.1.RELEASES
+
+# 1.0.0.RELEASES
+
+Tested under the following environments: 
+
+| Application Server | RDBMS             | Web Browser           |
+|--------------------|-------------------|-----------------------|
+| Tomcat 7.0.28      | PostgreSQL 8.4.11 | Firefox 23.0          |
+|                    |                   | Chrome 29.0.1547.76 m |
+|                    |                   | IE 10 10.0.9200.16686 |
+| Tomcat 7.0.28      | Oracle 11g        | Firefox 23.0          |
+| Resin 4.0.35       | PostgreSQL 8.4.11 | Firefox 23.0          |
