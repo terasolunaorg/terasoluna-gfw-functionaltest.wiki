@@ -4,12 +4,13 @@
 
 # 1.0.0.RELEASES (2013-12-11)
 
-Tested under the following environments: 
 
 <dl>
 <dt>OS</dt><dd>CentOS 6.2 64bit</dd>
 <dt>JVM</dt><dd>Java(TM) SE Runtime Environment (build 1.7.0_40-b43) Java HotSpot(TM) 64-Bit Server VM (build 24.0-b56, mixed mode)</dd>
 </dl>
+
+Tested under the following combinations: 
 
 | Application Server | RDBMS             | Web Browser           |
 |--------------------|-------------------|-----------------------|
