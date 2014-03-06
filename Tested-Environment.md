@@ -6,6 +6,11 @@
 
 Tested under the following environments: 
 
+<dl>
+<dt>OS</dt><dd>CentOS 6.2 64bit</dd>
+<dt>JVM</dt><dd>Java(TM) SE Runtime Environment (build 1.7.0_40-b43) Java HotSpot(TM) 64-Bit Server VM (build 24.0-b56, mixed mode)</dd>
+</dl>
+
 | Application Server | RDBMS             | Web Browser           |
 |--------------------|-------------------|-----------------------|
 | Tomcat 7.0.28      | PostgreSQL 8.4.11 | Firefox 23.0          |
