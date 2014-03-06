@@ -1,4 +1,4 @@
-terasoluna-gfw-web/QueryEscapeUtils
+terasoluna-gfw-common/QueryEscapeUtils
 ================================================================================
 
 Queryの%,_,％,＿をエスケープするテスト
