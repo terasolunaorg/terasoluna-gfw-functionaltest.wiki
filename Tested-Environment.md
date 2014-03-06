@@ -2,7 +2,7 @@
 
 # 1.0.1.RELEASES
 
-# 1.0.0.RELEASES
+# 1.0.0.RELEASES (2013-12-11)
 
 Tested under the following environments: 
 
