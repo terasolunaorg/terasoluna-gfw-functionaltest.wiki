@@ -1,4 +1,4 @@
-terasoluna-gfw-web/Sequencer
+terasoluna-gfw-common/Sequencer
 ================================================================================
 
 JdbcSequencerテスト
