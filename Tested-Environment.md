@@ -2,7 +2,7 @@
 
 # 1.0.1.RELEASES
 
-# 1.0.1.RC1
+# 1.0.1.RC1 (2014-05-XX)
 
 <dl>
 <dt>OS</dt><dd>CentOS 6.2 64bit</dd>
