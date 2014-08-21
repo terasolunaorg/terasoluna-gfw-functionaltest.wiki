@@ -1,6 +1,20 @@
-# 1.1.0.RELEASES
-
 # 1.0.1.RELEASES
+<dl>
+<dt>OS</dt><dd>CentOS 6.2 64bit</dd>
+<dt>JVM</dt><dd>Java(TM) SE Runtime Environment (build 1.7.0_55-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 24.55-b03, mixed mode)</dd>
+</dl>
+
+Tested under the following combinations: 
+
+| Application Server | RDBMS             | Web Browser             |
+|--------------------|-------------------|-------------------------|
+| Tomcat 7.0.53      | PostgreSQL 9.3.4  | Firefox ESR 24 (24.5.0) |
+| Tomcat 7.0.53      | Oracle 11gR1      | Firefox ESR 24 (24.5.0) |
+| Resin 4.0.37       | PostgreSQL 9.3.4  | Firefox ESR 24 (24.5.0) |
+| Resin 4.0.37       | Oracle 11gR1      | Firefox ESR 24 (24.5.0) |
+| WebLogic 12.1.2    | Oracle 11gR1      | Firefox ESR 24 (24.5.0) |
+
 
 # 1.0.0.RELEASES (2013-12-11)
 
