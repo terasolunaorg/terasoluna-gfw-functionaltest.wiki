@@ -1,4 +1,4 @@
-# 1.0.1.RELEASES
+# 1.0.1.RELEASE  (2014-08-22)
 <dl>
 <dt>OS</dt><dd>CentOS 6.2 64bit</dd>
 <dt>JVM</dt><dd>Java(TM) SE Runtime Environment (build 1.7.0_55-b13)
@@ -16,7 +16,7 @@ Tested under the following combinations:
 | WebLogic 12.1.2    | Oracle 11gR1      | Firefox ESR 24 (24.5.0) |
 
 
-# 1.0.0.RELEASES (2013-12-11)
+# 1.0.0.RELEASE (2013-12-11)
 
 <dl>
 <dt>OS</dt><dd>CentOS 6.2 64bit</dd>
