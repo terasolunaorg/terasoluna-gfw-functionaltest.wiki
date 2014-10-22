@@ -11,7 +11,6 @@ terasoluna-gfw-functional-test
    [Common]-Test-case-design-of-QueryEscapeUtils
    [Common]-Test-case-design-of-Sequencer
    [Web]-Test-case-design-of-CodeList
-   [Web]-Test-case-design-of-CSRFToken
    [Web]-Test-case-design-of-Download
    [Web]-Test-case-design-of-ELfunctions
    [Web]-Test-case-design-of-ExceptionHandling
