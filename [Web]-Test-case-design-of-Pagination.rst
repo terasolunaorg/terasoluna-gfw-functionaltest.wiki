@@ -590,7 +590,7 @@ PaginationTag出力テスト
        * disableHtmlEscapeOfCriteriaQuery=trueを指定する。
      - * 指定した値がページ検索時に引き継がれること。
 
-21. pathTmpl、criteriaQueryの組み合わせ指定
+21. pathTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
@@ -609,7 +609,8 @@ PaginationTag出力テスト
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/21_1/{page}/{size}" に変更されていること。
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
    * - | 21.2 
      - | 20X系
      - | pathTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
@@ -617,9 +618,10 @@ PaginationTag出力テスト
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/21_1/{page}/{size}" に変更されていること。
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
  
-22. queryTmpl、criteriaQueryの組み合わせ指定
+22. queryTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
@@ -639,7 +641,8 @@ PaginationTag出力テスト
        * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
      - * ページネーションのリンクのクエリが以下になっていること
        * ?page=1&size=100&sort=fistname&personId=DESC
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
    * - | 22.2 
      - | 20X系
      - | queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
@@ -648,9 +651,10 @@ PaginationTag出力テスト
        * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
      - * ページネーションのリンクのクエリが以下になっていること
        * ?page=1&size=100&sort=fistname&personId=DESC
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
 
-23. pathTmpl、queryTmpl、criteriaQueryの組み合わせ指定
+23. pathTmpl、queryTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
@@ -672,7 +676,8 @@ PaginationTag出力テスト
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
        * ページネーションのリンクのクエリが以下になっていること
        * ?page=1&size=100&sort=fistname&personId=DESC
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
    * - | 23.2 
      - | 20X系
      - | pathTmpl、queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
@@ -683,5 +688,6 @@ PaginationTag出力テスト
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
        * ページネーションのリンクのクエリが以下になっていること
        * ?page=1&size=100&sort=fistname&personId=DESC
-       * 指定した値がページ検索時に引き継がれること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
 
