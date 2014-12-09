@@ -636,21 +636,19 @@ PaginationTag出力テスト
    * - | 22.1 
      - | 20X系
      - | queryTmpl、criteriaQuery(f:query使用)の組み合わせ時の確認
-     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
+     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
-     - * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&personId=DESC
+     - * ページネーションのリンクのクエリが"?page=1&size=10&sort=personId,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
    * - | 22.2 
      - | 20X系
      - | queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
-     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
+     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
-     - * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&personId=DESC
+     - * ページネーションのリンクのクエリが"?page=1&size=10&sort=personId,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
 
@@ -670,24 +668,22 @@ PaginationTag出力テスト
      - | 20X系
      - | pathTmpl、queryTmpl、criteriaQuery(f:query使用)の組み合わせ時の確認
      - * pathTmpl="/pagination/23_1/{page}/{size}" を指定
-       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
+       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
-       * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&personId=DESC
+       * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
    * - | 23.2 
      - | 20X系
      - | pathTmpl、queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
      - * pathTmpl="/pagination/23_1/{page}/{size}" を指定
-       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
+       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
        * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
        * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
      - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
-       * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&personId=DESC
+       * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
 
