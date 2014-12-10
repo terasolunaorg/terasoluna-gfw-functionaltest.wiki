@@ -354,6 +354,7 @@ PaginationTag出力テスト
 
 
 12. activeClassの指定
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
    :header-rows: 1
@@ -562,18 +563,127 @@ PaginationTag出力テスト
      - 確認内容
    * - | 20.1
      - | 20X系
-     - | criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
-     - * 検索条件には、URLエンコーディング対象の文字を含める。
+     - | criteriaQuery属性(f:query使用)に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+     - * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
      - * 検索条件に指定した値がページ検索時に引き継がれていること。
    * - | 20.2
+     - | 20X系
+     - | criteriaQuery属性(f:u使用)に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+     - * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
+     - * 検索条件に指定した値がページ検索時に引き継がれていること。
+   * - | 20.3
      - | 20X系
      - | criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)がXSS対策されることを確認する。
      - * 検索条件には、XSS対策が必要な文字を含める。
        * disableHtmlEscapeOfCriteriaQuery=false(or 属性省略)を指定する。
      - * XSS対策が必要な文字がエスケープされ、指定した値がページ検索時に引き継がれること。
-   * - | 20.3
+   * - | 20.4
      - | 20X系
      - | criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)に対してXSS対策(HTMLエスケープ処理)を無効化できることを確認する。
-     - * 検索条件には、URL Encodingが行われた文字(XSS対策が不要な文字)を指定する。
+     - * 検索条件には、URL Encodingが行われた文字(XSS対策が不要な文字、f:query使用)を指定する。
        * disableHtmlEscapeOfCriteriaQuery=trueを指定する。
      - * 指定した値がページ検索時に引き継がれること。
+   * - | 20.5
+     - | 20X系
+     - | criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)に対してXSS対策(HTMLエスケープ処理)を無効化できることを確認する。
+     - * 検索条件には、URL Encodingが行われた文字(XSS対策が不要な文字、f:u使用)を指定する。
+       * disableHtmlEscapeOfCriteriaQuery=trueを指定する。
+     - * 指定した値がページ検索時に引き継がれること。
+
+21. pathTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 21.1 
+     - | 20X系
+     - | pathTmpl、criteriaQuery(f:query使用)の組み合わせ時の確認
+     - * pathTmpl="/pagination/21_1/{page}/{size}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
+     - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/21_1/{page}/{size}" に変更されていること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+   * - | 21.2 
+     - | 20X系
+     - | pathTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
+     - * pathTmpl="/pagination/21_1/{page}/{size}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
+     - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/21_1/{page}/{size}" に変更されていること。
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+ 
+22. queryTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 22.1 
+     - | 20X系
+     - | queryTmpl、criteriaQuery(f:query使用)の組み合わせ時の確認
+     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
+     - * ページネーションのリンクのクエリが"?page=1&size=10&sort=personId,DESC"になっていること
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+   * - | 22.2 
+     - | 20X系
+     - | queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
+     - * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
+     - * ページネーションのリンクのクエリが"?page=1&size=10&sort=personId,DESC"になっていること
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+
+23. pathTmpl、queryTmpl、criteriaQueryの組み合わせによる検索条件のURLエンコーディングと引き継ぎ確認
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 23.1 
+     - | 20X系
+     - | pathTmpl、queryTmpl、criteriaQuery(f:query使用)の組み合わせ時の確認
+     - * pathTmpl="/pagination/23_1/{page}/{size}" を指定
+       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:query使用)を含める。
+     - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
+       * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+   * - | 23.2 
+     - | 20X系
+     - | pathTmpl、queryTmpl、criteriaQuery(f:u使用)の組み合わせ時の確認
+     - * pathTmpl="/pagination/23_1/{page}/{size}" を指定
+       * queryTmpl="page={page}&size={size}&sort={sortOrderProperty},{sortOrderDirection}" を指定
+       * criteriaQuery属性に指定した引き継ぎ条件(クエリ文字列)でページ検索が行われることを確認する。
+       * 検索条件には、URLエンコーディング対象の文字(f:u使用)を含める。
+     - * ページネーションのリンクのURLのパスが "/terasoluna-gfw-functionaltest-web/pagination/23_1/{page}/{size}" に変更されていること。
+       * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
+       * 検索条件に指定した値がURLエンコーディングされていること。
+       * 検索条件に指定した値がページ検索時に引き継がれること。
+
