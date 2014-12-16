@@ -51,12 +51,18 @@ MessagePanelTag出力テスト
      - * ResultMessagesにinfoで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!" 
      - * "Hello World!!"が表示されていること
        * <div>タグのクラスに "alert alert-info" が指定されていること
-   * - | 1.5 
+   * - | 1.5.1
      - | 20X系
      - | StandardResultMessageTypeの確認(warn) でtypeを設定した場合のメッセージ表示テスト
      - * ResultMessagesにwarnで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
      - * "Hello World!!"が表示されていること
        * <div>タグのクラスに "alert alert-warn" が指定されていること
+   * - | 1.5.2 
+     - | 20X系
+     - | StandardResultMessageTypeの確認(warning) でtypeを設定した場合のメッセージ表示テスト
+     - * ResultMessagesにwarningで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
+     - * "Hello World!!"が表示されていること
+       * <div>タグのクラスに "alert alert-warning" が指定されていること
    * - | 1.6 
      - | 20X系
      - | StandardResultMessageTypeの確認(error) でtypeを設定した場合のメッセージ表示テスト
@@ -261,29 +267,29 @@ MessagePanelTag出力テスト
      - 確認内容
    * - | 5.1 
      - | 20X系
-     - | messagesType="warn" を指定 + messagesAttributeName="login_error_message" を指定した値で変更されているかのテスト
+     - | messagesType="warning" を指定 + messagesAttributeName="login_error_message" を指定した値で変更されているかのテスト
      - * messagesAttributeName="login_error_message"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
        * ResultMessagesに文字列の、"Warn Message!!" を設定する
-       * messagesType="warn" を指定
+       * messagesType="warning" を指定
      - * "Warn Message!!" が出力されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
+       * <div>タグのクラスに "alert alert-warning" が指定されていること
    * - | 5.2 
      - | 20X系
-     - | messagesType="warn" を指定 + messagesAttributeName="login_error_message" ResultMessages.error() を指定し、typeが上書きされていることのテスト
+     - | messagesType="warning" を指定 + messagesAttributeName="login_error_message" ResultMessages.error() を指定し、typeが上書きされていることのテスト
      - * messagesAttributeName="login_error_message"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
        * ResultMessagesにerrorで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Warn Message!!"
-       * messagesType="warn" を指定
+       * messagesType="warning" を指定
      - * "Warn Message!!" が出力されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
+       * <div>タグのクラスに "alert alert-warning" が指定されていること
    * - | 5.3 
      - | 20X系
-     - | messagesType="warn" を指定 + messagesAttributeNameの表示項目にResultMessageを複数指定した場合のテスト
+     - | messagesType="warning" を指定 + messagesAttributeNameの表示項目にResultMessageを複数指定した場合のテスト
      - * messagesAttributeName="login_error_messages"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
        * ResultMessagesにerrorで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Warn Message!!"
        * ResultMessagesにerrorで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Error Message!!" 
-       * messagesType="warn" を指定
+       * messagesType="warning" を指定
      - * "Warn Message!!"、"Error Message!!"が出力されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
+       * <div>タグのクラスに "alert alert-warning" が指定されていること
 
 
 6. ResultMessageTypeの独自実装
