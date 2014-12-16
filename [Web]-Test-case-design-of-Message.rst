@@ -271,7 +271,6 @@ MessagePanelTag出力テスト
      - * messagesAttributeName="login_error_message"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
        * ResultMessagesに文字列の、"Warn Message!!" を設定する
        * messagesType="warn" を指定
-       * ResultMessagesにwarnを指定
      - * "Warn Message!!" が出力されていること
        * <div>タグのクラスに "alert alert-warn" が指定されていること
    * - | 5.2 
