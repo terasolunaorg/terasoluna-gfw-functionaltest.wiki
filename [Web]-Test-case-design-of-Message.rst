@@ -59,10 +59,10 @@ MessagePanelTag出力テスト
        * <div>タグのクラスに "alert alert-warn" が指定されていること
    * - | 1.5.2 
      - | 20X系
-     - | StandardResultMessageTypeの確認(warn) でtypeを設定した場合のメッセージ表示テスト
+     - | StandardResultMessageTypeの確認(warning) でtypeを設定した場合のメッセージ表示テスト
      - * ResultMessagesにwarningで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
      - * "Hello World!!"が表示されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
+       * <div>タグのクラスに "alert alert-warning" が指定されていること
    * - | 1.6 
      - | 20X系
      - | StandardResultMessageTypeの確認(error) でtypeを設定した場合のメッセージ表示テスト
@@ -265,22 +265,13 @@ MessagePanelTag出力テスト
      - 試験項目
      - 試験条件
      - 確認内容
-   * - | 5.1.1 
+   * - | 5.1 
      - | 20X系
      - | messagesType="warn" を指定 + messagesAttributeName="login_error_message" を指定した値で変更されているかのテスト
      - * messagesAttributeName="login_error_message"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
        * ResultMessagesに文字列の、"Warn Message!!" を設定する
        * messagesType="warn" を指定
        * ResultMessagesにwarnを指定
-     - * "Warn Message!!" が出力されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
-   * - | 5.1.2 
-     - | 20X系
-     - | messagesType="warn" を指定 + messagesAttributeName="login_error_message" を指定した値で変更されているかのテスト
-     - * messagesAttributeName="login_error_message"を指定し、ResultMessagesを設定したmodelの属性名も"login_error_message"に指定
-       * ResultMessagesに文字列の、"Warn Message!!" を設定する
-       * messagesType="warn" を指定
-       * ResultMessagesにwarningを指定
      - * "Warn Message!!" が出力されていること
        * <div>タグのクラスに "alert alert-warn" が指定されていること
    * - | 5.2 
