@@ -115,10 +115,10 @@ PaginationTag出力テスト
      - | active/disabledのページリンクを押下しても、リクエストが送信されないこと。（デフォルト"javascript:void(0)"のため）
      - * Pageオブジェクトのページ数が20
        * currentPage=1
-     - * previousLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * firstLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * page=1をクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * nextLinkをクリックしたらリクエストが送信されること。（xtrackが変更されること）
+     - * previousLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
 
 
 2. pathTmplの指定
@@ -715,7 +715,8 @@ PaginationTag出力テスト
      - * Pageオブジェクトのページ数が20
        * currentPage=1
      - * page=1がactiveになっていること
-       * page=1をクリックしたらリクエストが送信されること。（xtrackが変更されること）
+       * page=1のリンクのクエリが"?page=0&size=15"になっていること。
+       * page=1をクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
 
 25. JavaScriptを使用したページリンクの無効化
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -735,12 +736,12 @@ PaginationTag出力テスト
      - * Pageオブジェクトのページ数が20
        * currentPage=1
        * paginationタグにdisabledHref="#"属性を追加
-       * jspにJavaScriptでクリック禁止を追加
+       * jspにJavaScriptでクリック無効を追加
      - * previousLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
        * firstLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
        * page=1のリンクがデフォルトの"javascript:void(0)"から変更されていること
-       * previousLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * firstLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * page=1をクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
-       * nextLinkをクリックしたらリクエストが送信されること。（xtrackが変更されること）
+       * previousLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
 
