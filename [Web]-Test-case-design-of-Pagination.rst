@@ -110,6 +110,15 @@ PaginationTag出力テスト
        * nextLinkがactiveになっていること
        * firstLinkがactiveになっていること
        * lastLinkがactiveになっていること
+   * - | 1.11
+     - | 20X系
+     - | active/disabledのページリンクを押下しても、リクエストが送信されないこと。（デフォルト"javascript:void(0)"のため）
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+     - * previousLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（xtrackが変更されること）
 
 
 2. pathTmplの指定
@@ -687,4 +696,51 @@ PaginationTag出力テスト
        * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
+
+24. enableLinkOfCurrentPage=trueの場合、currentPageのリクエストが行われること
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 24.1
+     - | 20X系
+     - | activeのページリンクを押下して、リクエストが送信されること。
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+     - * page=1がactiveになっていること
+       * page=1をクリックしたらリクエストが送信されること。（xtrackが変更されること）
+
+25. JavaScriptを使用したページリンクの無効化
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 25.1
+     - | 20X系
+     - | disabeled,activeのページリンクが
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+       * paginationタグにdisabledHref="#"属性を追加
+       * jspにJavaScriptでクリック禁止を追加
+     - * previousLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * firstLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * page=1のリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * previousLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（xtrackが変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（xtrackが変更されること）
 
