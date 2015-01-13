@@ -25,14 +25,14 @@ PaginationTag出力テスト
      - * Pageオブジェクトのページ数が3
        * currentPage=1
      - * 1~3ページがすべて表示されていること
-       * currentPageへのリンクのクエリが「?page=0&size=100」となっていること
+       * currentPageへのリンクのクエリが「javascript:void(0)」となっていること
        * ページネーションを構成する外側のHTMLタグが<ul>であること ※ 1
        * ページネーションを構成する内側のHTMLタグが<li>であること ※ 1
        * previousLinkが&lt;になっていること ※ 1
        * nextLinkが&gt;になっていること ※ 1
        * firstLinkが&lt;&lt;になっていること ※ 1
        * lastLinkが&gt;&gt;になっていること  ※ 1
-       * previousLinkの遷移先が、# になっていること ※ 1
+       * previousLinkの遷移先が、javascript:void(0) になっていること ※ 1
        * currentPageに指定されたクラスが、“active”であること ※ 1
        * firstLinkに指定されたクラスが、“disabled”であること ※ 1
        * lastPageで3ページ目に移動できること
@@ -152,7 +152,8 @@ PaginationTag出力テスト
        * currentPage=1
        * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
      - * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&Direction=DESC
+       * currentPage=1 = javascript:void(0)
+       * page=2 = ?page=1&size=100&sort=fistname&Direction=DESC
 
 4. maxDisplayCountの指定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -317,7 +318,7 @@ PaginationTag出力テスト
      - | 最終ページへ進むリンクの表示内容が指定した値に変更されていることのテスト
      - * Pageオブジェクトのページ数が3
        * lastLinkText="last" を指定
-     - * lastLinkが*になっていること
+     - * lastLinkの表示テキストが"last"になっていること
    * - | 10.2 
      - | 20X系
      - | 最終ページへ進むリンクの表示内容がブランクの場合、デフォルト表示されていることのテスト
