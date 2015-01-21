@@ -7,9 +7,9 @@ terasoluna-gfw-functional-test
    :maxdepth: 1
    :numbered:
 
-   [Common]-Test-case-design-of-DateFactory
    [Common]-Test-case-design-of-QueryEscapeUtils
    [Common]-Test-case-design-of-Sequencer
+   [JodaTime]-Test-case-design-of-JodaTimeDateFactory
    [Web]-Test-case-design-of-CodeList
    [Web]-Test-case-design-of-Download
    [Web]-Test-case-design-of-ELfunctions
