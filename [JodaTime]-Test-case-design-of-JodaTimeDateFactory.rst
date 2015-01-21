@@ -3,7 +3,7 @@ terasoluna-gfw-jodatime/JodaTimeDateFactory
 
 org.terasoluna.gfw.common.date.jodatimeパッケージのテスト
 
-DateFactoryテスト
+JodaTimeDateFactoryテスト
 --------------------------------------------------------------------------------
 
 テストケースクラス:org.terasoluna.gfw.functionaltest.app.date.DateTest
