@@ -25,14 +25,14 @@ PaginationTag出力テスト
      - * Pageオブジェクトのページ数が3
        * currentPage=1
      - * 1~3ページがすべて表示されていること
-       * currentPageへのリンクのクエリが「?page=0&size=100」となっていること
+       * currentPageへのリンクのクエリが「javascript:void(0)」となっていること
        * ページネーションを構成する外側のHTMLタグが<ul>であること ※ 1
        * ページネーションを構成する内側のHTMLタグが<li>であること ※ 1
        * previousLinkが&lt;になっていること ※ 1
        * nextLinkが&gt;になっていること ※ 1
        * firstLinkが&lt;&lt;になっていること ※ 1
        * lastLinkが&gt;&gt;になっていること  ※ 1
-       * previousLinkの遷移先が、# になっていること ※ 1
+       * previousLinkの遷移先が、javascript:void(0) になっていること ※ 1
        * currentPageに指定されたクラスが、“active”であること ※ 1
        * firstLinkに指定されたクラスが、“disabled”であること ※ 1
        * lastPageで3ページ目に移動できること
@@ -110,6 +110,15 @@ PaginationTag出力テスト
        * nextLinkがactiveになっていること
        * firstLinkがactiveになっていること
        * lastLinkがactiveになっていること
+   * - | 1.11
+     - | 20X系
+     - | active/disabledのページリンクを押下しても、リクエストが送信されないこと。（デフォルト"javascript:void(0)"のため）
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+     - * previousLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
 
 
 2. pathTmplの指定
@@ -152,7 +161,8 @@ PaginationTag出力テスト
        * currentPage=1
        * queryTmpl="page={page}&size={size}&sort={sortOrderProperty}&Direction={sortOrderDirection}" を指定
      - * ページネーションのリンクのクエリが以下になっていること
-       * ?page=1&size=100&sort=fistname&Direction=DESC
+       * currentPage=1 = javascript:void(0)
+       * page=2 = ?page=1&size=100&sort=fistname&Direction=DESC
 
 4. maxDisplayCountの指定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -317,7 +327,7 @@ PaginationTag出力テスト
      - | 最終ページへ進むリンクの表示内容が指定した値に変更されていることのテスト
      - * Pageオブジェクトのページ数が3
        * lastLinkText="last" を指定
-     - * lastLinkが*になっていること
+     - * lastLinkの表示テキストが"last"になっていること
    * - | 10.2 
      - | 20X系
      - | 最終ページへ進むリンクの表示内容がブランクの場合、デフォルト表示されていることのテスト
@@ -686,4 +696,52 @@ PaginationTag出力テスト
        * ページネーションのリンクのクエリが"?page=1&size=10&sort=firstname,DESC"になっていること
        * 検索条件に指定した値がURLエンコーディングされていること。
        * 検索条件に指定した値がページ検索時に引き継がれること。
+
+24. enableLinkOfCurrentPage=trueの場合、currentPageのリクエストが行われること
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 24.1
+     - | 20X系
+     - | activeのページリンクを押下して、リクエストが送信されること。
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+     - * page=1がactiveになっていること
+       * page=1のリンクのクエリが"?page=0&size=15"になっていること。
+       * page=1をクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
+
+25. JavaScriptを使用したページリンクの無効化
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 25.1
+     - | 20X系
+     - | disabeled,activeのページリンクが
+     - * Pageオブジェクトのページ数が20
+       * currentPage=1
+       * paginationタグにdisabledHref="#"属性を追加
+       * jspにJavaScriptでクリック無効を追加
+     - * previousLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * firstLinkのリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * page=1のリンクがデフォルトの"javascript:void(0)"から変更されていること
+       * previousLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * firstLinkをクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * page=1をクリックしてもリクエストが送信されないこと。（フッターのX-Trackの値が変更されないこと）
+       * nextLinkをクリックしたらリクエストが送信されること。（フッターのX-Trackの値が変更されること）
 
