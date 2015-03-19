@@ -1,6 +1,45 @@
 Tested Environment
 ================================================================================
 
+1.0.2.RELEASE  (2015-02-23)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+OS
+  CentOS 6.5 64bit
+JVM
+  | Java(TM) SE Runtime Environment (build 1.7.0_72-b14)
+  | Java HotSpot(TM) 64-Bit Server VM (build 24.72-b04, mixed mode)
+  | **AND**
+  | Java(TM) SE Runtime Environment (build 1.8.0_25-b17)
+  | Java HotSpot(TM) 64-Bit Server VM (build 25.25-b02, mixed mode)
+
+Tested under the following combinations: 
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - Web Browser
+   * - | Tomcat 7.0.56
+     - | PostgreSQL 9.3.5
+     - | Firefox ESR 31 (31.3.0)
+   * - | Tomcat 7.0.56
+     - | Oracle 12gR1 (12.1.0.2.0)
+     - | Firefox ESR 31 (31.3.0)
+   * - | Resin 4.0.40
+     - | PostgreSQL 9.3.5
+     - | Firefox ESR 31 (31.3.0)
+   * - | Resin 4.0.40
+     - | Oracle 12gR1 (12.1.0.2.0)
+     - | Firefox ESR 31 (31.3.0)
+   * - | Weblogic 12.1.3
+     - | Oracle 12gR1 (12.1.0.2.0)
+     - | Firefox ESR 31 (31.3.0)
+   * - | Tomcat 7.0.56
+     - | Oracle 11gR2 (11.2.0.1.0)
+     - | Firefox ESR 31 (31.3.0)
+
 1.0.1.RELEASE  (2014-08-22)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
