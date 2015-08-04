@@ -67,9 +67,9 @@ Tested under the following combinations:
      - RDBMS
      - JDK
      - Web Browser
-   * - Tomcat 8.0.23
-     - PostgreSQL 9.3.7
-     - OpenJDK 8u45
+   * - Tomcat 8.0.14
+     - PostgreSQL 9.3.5
+     - OpenJDK 8u25
      - Firefox ESR 38 (38.1.0)
 
 5.0.0.RELEASE  (2015-02-23)
