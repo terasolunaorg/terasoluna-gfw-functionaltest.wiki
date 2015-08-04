@@ -1,6 +1,77 @@
 Tested Environment
 ================================================================================
 
+5.0.1.RELEASE  (2015-08-04)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 6.5 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 8.0.23
+     - PostgreSQL 9.3.7
+     - OpenJDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - Tomcat 7.0.62
+     - PostgreSQL 9.3.7
+     - OpenJDK 7u79
+     - Firefox ESR 38 (38.1.0)
+   * - Tomcat 8.0.23
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - WebLogic 12.1.3
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - JBoss EAP 6.4.0.GA
+     - PostgreSQL 9.3.7
+     - OpenJDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - Tomcat 7.0.62
+     - PostgreSQL 9.3.7
+     - Oracle JDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - Tomcat 7.0.62
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - Tomcat 7.0.62
+     - Oracle 12.1.0.2.0
+     - OpenJDK 8u45
+     - Firefox ESR 38 (38.1.0)
+   * - WebLogic 12.1.3
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 7u79
+     - Firefox ESR 38 (38.1.0)
+
+
+1.0.3.RELEASE  (2015-08-04)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 6.5 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 8.0.23
+     - PostgreSQL 9.3.7
+     - OpenJDK 8u45
+     - Firefox ESR 38 (38.1.0)
+
 5.0.0.RELEASE  (2015-02-23)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
@@ -13,7 +84,7 @@ JVM
   | Java(TM) SE Runtime Environment (build 1.8.0_25-b17)
   | Java HotSpot(TM) 64-Bit Server VM (build 25.25-b02, mixed mode)
 
-Tested under the following combinations: 
+Tested under the following combinations:
 
 .. list-table::
    :header-rows: 1
@@ -43,7 +114,7 @@ JVM
   | Java(TM) SE Runtime Environment (build 1.8.0_25-b17)
   | Java HotSpot(TM) 64-Bit Server VM (build 25.25-b02, mixed mode)
 
-Tested under the following combinations: 
+Tested under the following combinations:
 
 .. list-table::
    :header-rows: 1
@@ -76,11 +147,11 @@ Tested under the following combinations:
 OS
   CentOS 6.2 64bit
 JVM
-  | Java(TM) SE Runtime Environment (build 1.7.0_55-b13) 
+  | Java(TM) SE Runtime Environment (build 1.7.0_55-b13)
   | Java HotSpot(TM) 64-Bit Server VM (build 24.55-b03, mixed mode)
 
 
-Tested under the following combinations: 
+Tested under the following combinations:
 
 .. list-table::
    :header-rows: 1
@@ -113,7 +184,7 @@ JVM
   | Java(TM) SE Runtime Environment (build 1.7.0_40-b43)
   | Java HotSpot(TM) 64-Bit Server VM (build 24.0-b56, mixed mode)
 
-Tested under the following combinations: 
+Tested under the following combinations:
 
 .. list-table::
    :header-rows: 1
@@ -122,10 +193,10 @@ Tested under the following combinations:
      - RDBMS
      - Web Browser
    * - | Tomcat 7.0.28
-     - | PostgreSQL 8.4.11 
+     - | PostgreSQL 8.4.11
      - | Firefox 23.0
    * - | Tomcat 7.0.28
-     - | PostgreSQL 8.4.11 
+     - | PostgreSQL 8.4.11
      - | Chrome 29.0.1547.76 m
    * - | Tomcat 7.0.28
      - | PostgreSQL 9.3.4
