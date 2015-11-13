@@ -21,4 +21,5 @@ terasoluna-gfw-functional-test
    [Web]-Test-case-design-of-Pagination
    [Web]-Test-case-design-of-Redirect
    [Web]-Test-case-design-of-TransactionToken
+   [Web]-Test-case-design-of-Validation
    Tested-Environment
