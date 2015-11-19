@@ -24,10 +24,17 @@ Validation テスト
      - 確認内容
    * - | 1.1 
      - | 20X系
-     - | 指定したvalue,chasetの値で、バイト長最小チェックが行われること
-     - * String型プロパティに対して、`@ByteMin(value = 6, charset = "shift-jis")` を指定する
-       * 入力値に境界値となる値を入力する
-     - * 入力値を指定したcharsetでエンコードしたバイト長が、指定したvalueの値以上である場合に、入力チェックをパスすることを確認する
+     - | 指定したvalue,chasetの値で、検証が行われること（正常）
+     - * String型プロパティに `@ByteMin` を付与する
+     
+        .. code-block:: java
+        
+            @ByteMin(value = 6,
+                charset = "Shift_JIS")
+            private String property;
+     
+       * 入力値に境界内となる値を入力する
+     - * 検証をパスすることを確認する
      
 
 `@ByteMax` アノテーションと属性の確認
@@ -45,10 +52,17 @@ Validation テスト
      - 確認内容
    * - | 2.1 
      - | 20X系
-     - | 指定したvalue,charsetの値で、バイト長最大チェックが行われること
-     - * String型プロパティに対して、`@ByteMax(value = 6, charset = "shift-jis")` を指定する
-       * 入力値に境界値となる値を入力する
-     - * 入力値を指定したcharsetでエンコードしたバイト長が、指定したvalueの値以下である場合に、入力チェックをパスすることを確認する
+     - | 指定したvalue,charsetの値で、検証が行われること（正常）
+     - * String型プロパティに `@ByteMax` を付与する
+     
+        .. code-block:: java
+        
+            @ByteMax(value = 6,
+                charset = "Shift_JIS")
+            private String property;
+     
+       * 入力値に境界内となる値を入力する
+     - * 検証をパスすることを確認する
 
 
 `@Compare` アノテーションと属性の確認
@@ -66,7 +80,19 @@ Validation テスト
      - 確認内容
    * - | 3.1 
      - | 20X系
-     - | 指定したsource,destionationの値で、比較チェックが行われること
-     - * String型プロパティ`source` ,`destination` を持ったクラスに対して、`@Compare(source = "source", destination = "destionation", operator = Operator.EQUAL)` を指定する
-       * `source` と`destination` に同一の値、および異なる値を入力する
-     - * `source` と`destination` に同一の値を入力した場合に、入力チェックをパスすることを確認する
+     - | 指定したsource,destionation,operator,pathの値で、検証が行われること（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(source = "source",
+                destination = "destionation",
+                operator = Compare.Operator.EQUAL,
+                path = Compare.Path.DESTINATION)
+            public class TestClass {
+                private Integer source;
+                private Integer destination;
+            }
+     
+       * `source` と `destination` に同一の値を入力する
+     - * 検証をパスすることを確認する
