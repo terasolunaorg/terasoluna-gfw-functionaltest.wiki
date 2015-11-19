@@ -106,37 +106,245 @@ Validation テスト
      - 確認内容
    * - | 3.1 
      - | 20X系
-     - | 指定したsource,destionation,operator,pathの値で、検証が行われること（正常）
+     - | 指定したleft,right,operator,requireBoth,nodeの値で、検証が行われること（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
-            @Compare(source = "source",
-                destination = "destionation",
+            @Compare(left = "left",
+                right = "right",
                 operator = Compare.Operator.EQUAL,
-                path = Compare.Path.DESTINATION)
+                requireBoth = true,
+                node = Compare.Node.PROPERTY)
             public class TestClass {
-                private Integer source;
-                private Integer destination;
+                private Integer left;
+                private Integer right;
             }
      
-       * `source` と `destination` に同一の値を入力する
+       * `left` と `right` に同一の値を入力する
      - * 検証をパスすることを確認する
    * - | 3.2 
      - | 40X系
-     - | 指定したsource,destionation,operator,pathの値で、検証が行われること（検証エラー）
+     - | 指定したleft,right,operator,requireBoth,nodeの値で、検証が行われること（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
-            @Compare(source = "source",
-                destination = "destionation",
+            @Compare(left = "left",
+                right = "right",
                 operator = Compare.Operator.EQUAL,
-                path = Compare.Path.DESTINATION)
+                requireBoth = true,
+                node = Compare.Node.PROPERTY)
             public class TestClass {
-                private Integer source;
-                private Integer destination;
+                private Integer left;
+                private Integer right;
             }
      
-       * `source` と `destination` に異なる値を入力する
-     - * 検証をパスせず、プロパティ `destination` に対するエラーメッセージが表示されることを確認する
+       * `left` と `right` に異なる値を入力する
+     - * 検証をパスせず、プロパティ `right` に対するエラーメッセージが表示されることを確認する
+   * - | 3.3 
+     - | 20X系
+     - | Compare.Operator.EQUALが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に同一の値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.4 
+     - | 40X系
+     - | Compare.Operator.EQUALが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に異なる値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.5 
+     - | 20X系
+     - | Compare.Operator.GRATER_THANが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.GRATER_THAN)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` より大きな値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.6 
+     - | 40X系
+     - | Compare.Operator.GRATER_THANが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.GRATER_THAN)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` 以下の値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.7 
+     - | 20X系
+     - | Compare.Operator.GRATER_THAN_OR_EQUALが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.GRATER_THAN_OR_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` 以上の値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.8 
+     - | 40X系
+     - | Compare.Operator.GRATER_THAN_OR_EQUALが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.GRATER_THAN_OR_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` より小さな値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.9 
+     - | 20X系
+     - | Compare.Operator.LESS_THANが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.LESS_THAN)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` より小さな値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.10 
+     - | 40X系
+     - | Compare.Operator.LESS_THANが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.LESS_THAN)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` 以上の値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.11 
+     - | 20X系
+     - | Compare.Operator.LESS_THAN_OR_EQUALが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.LESS_THAN_OR_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` 以下の値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.12 
+     - | 40X系
+     - | Compare.Operator.LESS_THAN_OR_EQUALが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.LESS_THAN_OR_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` に `right` より大きな値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.13 
+     - | 40X系
+     - | Compare.Node.PROPERTYが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.EQUAL,
+                node = Compare.Node.PROPERTY)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に異なる値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.14 
+     - | 40X系
+     - | Compare.Node.ROOT_BEANが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.EQUAL,
+                node = Compare.Node.ROOT_BEAN)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に異なる値を入力する
+     - * 検証をパスせず、ルートBeanに対するエラーメッセージが表示されることを確認する
