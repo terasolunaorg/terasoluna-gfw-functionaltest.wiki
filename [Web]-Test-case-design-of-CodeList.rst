@@ -489,6 +489,13 @@ ExistInCodeListテスト
        * 「key2」を入力した場合SAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
        * 「key4」を入力した場合SAMPLE_CODELISTのエラーが発生すること。
        * 「key6」を入力した場合SAMPLE_CODELISTとSAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
+   * - | 8.8
+     - | 20X系
+     - | パラメータに対してAnnotationを利用する。
+     - * ExistInParamCheckFormのitem8はJSPに使用する。
+       * @ExitInParamCheckCodeListを使用してMethod Validationを行う。
+       * @ExistInSampleCodeListの定義に@ExistInCodeList(codeListId = "CL_PARAMCHECK_CODELIST", message = "This message comes from extended codelist notifying that value doesn't exist in sample codelist")を使用する。
+     - * key1入力の場合エラーが発生しないこと。key5入力の場合「This message comes from extended codelist notifying that value doesn't exist in sample codelist」が表示されること。
      
 
 
