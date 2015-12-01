@@ -492,10 +492,11 @@ ExistInCodeListテスト
    * - | 8.8
      - | 20X系
      - | パラメータに対してAnnotationを利用する。
-     - * ExistInParamCheckFormのitem8はJSPに使用する。
-       * @ExitInParamCheckCodeListを使用してMethod Validationを行う。
-       * @ExistInSampleCodeListの定義に@ExistInCodeList(codeListId = "CL_PARAMCHECK_CODELIST", message = "This message comes from extended codelist notifying that value doesn't exist in sample codelist")を使用する。
-     - * key1入力の場合エラーが発生しないこと。key5入力の場合「This message comes from extended codelist notifying that value doesn't exist in sample codelist」が表示されること。
+     - * CodeListFormのitem1はJSPに使用する。
+       * Bean定義ファイルにCL_CODELIST08_08が定義されている。
+       * CL_CODELIST08_08に「Key1->label1, key2->label2」の定義がある。
+       * Serviceインターフェースのメソッドのパラメータに対して「@ExistInCodeList(codeListId = "CL_CODELIST08_08")」を使用する。
+     - * key1入力の場合エラーが発生しないこと。key5入力の場合「Does not exist in CL_CODELIST08_08」が表示されること。
      
 
 
