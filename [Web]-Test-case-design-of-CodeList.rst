@@ -489,6 +489,14 @@ ExistInCodeListテスト
        * 「key2」を入力した場合SAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
        * 「key4」を入力した場合SAMPLE_CODELISTのエラーが発生すること。
        * 「key6」を入力した場合SAMPLE_CODELISTとSAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
+   * - | 8.8
+     - | 20X系
+     - | パラメータに対してAnnotationを利用する。
+     - * CodeListFormのitem1はJSPに使用する。
+       * Bean定義ファイルにCL_CODELIST08_08が定義されている。
+       * CL_CODELIST08_08に「Key1->label1, key2->label2」の定義がある。
+       * Serviceインターフェースのメソッドのパラメータに対して「@ExistInCodeList(codeListId = "CL_CODELIST08_08")」を使用する。
+     - * key1入力の場合エラーが発生しないこと。key5入力の場合「Does not exist in CL_CODELIST08_08」が表示されること。
      
 
 
