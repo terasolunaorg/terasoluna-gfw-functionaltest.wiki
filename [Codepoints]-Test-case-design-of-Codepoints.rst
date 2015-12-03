@@ -160,58 +160,58 @@ CodePointsを使った文字種チェックテスト
 
   .. code-block:: java
   
-      @ConsisOf(JIS_X_0208_Hiragana.class)
+      @ConsistOf(JIS_X_0208_Hiragana.class)
       private String jisX208Hiragana;
   
-      @ConsisOf({JIS_X_0208_Hiragana.class, JIS_X_0208_Katakana.class})
+      @ConsistOf({JIS_X_0208_Hiragana.class, JIS_X_0208_Katakana.class})
       private String jisX208HiraganaKatakana;
   
-      @ConsisOf(ASCIIControlChars.class)
+      @ConsistOf(ASCIIControlChars.class)
       private String asciiCtrlChars;
   
-      @ConsisOf(ASCIIPrintableChars.class)
+      @ConsistOf(ASCIIPrintableChars.class)
       private String asciiPrntChars;
   
-      @ConsisOf(CRLF.class)
+      @ConsistOf(CRLF.class)
       private String crlf;
   
-      @ConsisOf(JIS_X_0201_Katakana.class)
+      @ConsistOf(JIS_X_0201_Katakana.class)
       private String jisX201Katakana;
   
-      @ConsisOf(JIS_X_0201_LatinLetters.class)
+      @ConsistOf(JIS_X_0201_LatinLetters.class)
       private String jisX201LatinLetters;
   
-      @ConsisOf(JIS_X_0208_SpecialChars.class)
+      @ConsistOf(JIS_X_0208_SpecialChars.class)
       private String jisX208SpecialChars;
   
-      @ConsisOf(JIS_X_0208_LatinLetters.class)
+      @ConsistOf(JIS_X_0208_LatinLetters.class)
       private String jisX208LatinLetters;
   
-      @ConsisOf(JIS_X_0208_Katakana.class)
+      @ConsistOf(JIS_X_0208_Katakana.class)
       private String jisX208Katakana;
   
-      @ConsisOf(JIS_X_0208_GreekLetters.class)
+      @ConsistOf(JIS_X_0208_GreekLetters.class)
       private String jisX208GreekLetteres;
   
-      @ConsisOf(JIS_X_0208_CyrillicLetters.class)
+      @ConsistOf(JIS_X_0208_CyrillicLetters.class)
       private String jisX0208CyrillicLetters;
   
-      @ConsisOf(JIS_X_0208_BoxDrawingChars.class)
+      @ConsistOf(JIS_X_0208_BoxDrawingChars.class)
       private String jisX0208BoxDrawingChars;
   
-      @ConsisOf(JIS_X_0208_Kanji.class)
+      @ConsistOf(JIS_X_0208_Kanji.class)
       private String jisX0208Kanji;
   
-      @ConsisOf(JIS_X_0213_Kanji.class)
+      @ConsistOf(JIS_X_0213_Kanji.class)
       private String jisX0213Kanji;
   
-      @ConsisOf(NumberChars.class)              // STPS0128 の新規クラス
+      @ConsistOf(NumberChars.class)              // STPS0128 の新規クラス
       private String numberChars;
   
-      @ConsisOf(HiraganaKatakanaChars.class)    // STPS0129 の新規クラス
+      @ConsistOf(HiraganaKatakanaChars.class)    // STPS0129 の新規クラス
       private String hiraganaKatakanaChars;
   
-      @ConsisOf(KanaChars.class)                // STPS0130 の新規クラス
+      @ConsistOf(KanaChars.class)                // STPS0130 の新規クラス
       private String kanaChars;
 
   準備2． JavaBeanの各フィールドに対応する入力部品を作成する。
@@ -325,14 +325,14 @@ CodePointsを使った文字種チェックテスト
      - | 20X系
      - | ASCIIControlCharsを使って文字種チェックを行う。
        | チェックエラーなし
-     - * asciiCtrlCharsの入力フィールドに "\\a\\b\\t\\v\\r\\n" を入力する。
+     - * asciiCtrlCharsの入力フィールドに "\\u0007\\b\\t\\u000b\\r\\n" を入力する。
        * リクエストを送る。
      - * エラーメッセージが表示されないこと。
    * - | 2.6
      - | 20X系
      - | ASCIIControlCharsを使って文字種チェックを行う。
        | チェックエラーあり
-     - * asciiCtrlCharsの入力フィールドに "\\a\\b\\tM\\v\\r\\n" を入力する。
+     - * asciiCtrlCharsの入力フィールドに "\\u0007\\b\\tM\\u000b\\r\\n" を入力する。
        * リクエストを送る。
      - * 対象の入力フィールドの横に以下エラーメッセージが表示されること。
        * Input value is a character type that is not allowed.
@@ -400,14 +400,14 @@ CodePointsを使った文字種チェックテスト
      - | 20X系
      - | JIS_X_0208_SpecialCharsを使って文字種チェックを行う。
        | チェックエラーなし
-     - * jisX208SpecialCharsの入力フィールドに "\\u3000☆★〠◯" を入力する。
+     - * jisX208SpecialCharsの入力フィールドに "\\u3000☆★〒◯" を入力する。
        * リクエストを送る。
      - * エラーメッセージが表示されないこと。
    * - | 2.16
      - | 20X系
      - | JIS_X_0208_SpecialCharsを使って文字種チェックを行う。
        | チェックエラーあり
-     - * jisX208SpecialCharsの入力フィールドに "ア\\u3000☆★〠◯" を入力する。
+     - * jisX208SpecialCharsの入力フィールドに "ア\\u3000☆★〒◯" を入力する。
        * リクエストを送る。
      - * 対象の入力フィールドの横に以下エラーメッセージが表示されること。
        * Input value is a character type that is not allowed.
