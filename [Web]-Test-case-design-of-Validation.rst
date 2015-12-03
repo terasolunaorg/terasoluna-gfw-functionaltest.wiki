@@ -178,14 +178,14 @@ Validation テスト
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
    * - | 3.5 
      - | 20X系
-     - | Compare.Operator.GRATER_THANが有効に働くこと（正常）
+     - | Compare.Operator.GREATER_THANが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
             @Compare(left = "left",
                 right = "right",
-                operator = Compare.Operator.GRATER_THAN)
+                operator = Compare.Operator.GREATER_THAN)
             public class TestClass {
                 private Integer left;
                 private Integer right;
@@ -195,14 +195,14 @@ Validation テスト
      - * 検証をパスすることを確認する
    * - | 3.6 
      - | 40X系
-     - | Compare.Operator.GRATER_THANが有効に働くこと（検証エラー）
+     - | Compare.Operator.GREATER_THANが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
             @Compare(left = "left",
                 right = "right",
-                operator = Compare.Operator.GRATER_THAN)
+                operator = Compare.Operator.GREATER_THAN)
             public class TestClass {
                 private Integer left;
                 private Integer right;
@@ -212,14 +212,14 @@ Validation テスト
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
    * - | 3.7 
      - | 20X系
-     - | Compare.Operator.GRATER_THAN_OR_EQUALが有効に働くこと（正常）
+     - | Compare.Operator.GREATER_THAN_OR_EQUALが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
             @Compare(left = "left",
                 right = "right",
-                operator = Compare.Operator.GRATER_THAN_OR_EQUAL)
+                operator = Compare.Operator.GREATER_THAN_OR_EQUAL)
             public class TestClass {
                 private Integer left;
                 private Integer right;
@@ -229,14 +229,14 @@ Validation テスト
      - * 検証をパスすることを確認する
    * - | 3.8 
      - | 40X系
-     - | Compare.Operator.GRATER_THAN_OR_EQUALが有効に働くこと（検証エラー）
+     - | Compare.Operator.GREATER_THAN_OR_EQUALが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
         .. code-block:: java
         
             @Compare(left = "left",
                 right = "right",
-                operator = Compare.Operator.GRATER_THAN_OR_EQUAL)
+                operator = Compare.Operator.GREATER_THAN_OR_EQUAL)
             public class TestClass {
                 private Integer left;
                 private Integer right;
