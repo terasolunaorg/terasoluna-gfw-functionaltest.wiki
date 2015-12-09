@@ -10,6 +10,7 @@ terasoluna-gfw-functional-test
    [Common]-Test-case-design-of-QueryEscapeUtils
    [Common]-Test-case-design-of-Sequencer
    [JodaTime]-Test-case-design-of-JodaTimeDateFactory
+   [String]-Test-case-design-of-String
    [Web]-Test-case-design-of-CodeList
    [Web]-Test-case-design-of-Download
    [Web]-Test-case-design-of-ELfunctions
