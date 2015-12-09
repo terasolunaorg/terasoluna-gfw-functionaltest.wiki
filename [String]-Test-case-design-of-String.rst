@@ -33,7 +33,7 @@ terasoluna-gfw-string/String
 
 
 
-2. Normalizer#normalizeで正規化を行う。
+2. 独自実装したFullHalfConverterで、全角半角文字列変換を行う。
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
@@ -48,47 +48,6 @@ terasoluna-gfw-string/String
      - 試験条件
      - 確認内容
    * - | 2.1
-     - | 20X系
-     - | Normalizer#normalizeで、"モジﾓｼﾞ"を正規化。
-       | 正規化形式 ： NFD
-     - | 
-     - * 正規化結果が"モシ\\u3099ﾓｼﾞ"となること。
-   * - | 2.2
-     - | 20X系
-     - | Normalizer#normalizeで、"モシ\\u3099ﾓｼﾞ"を正規化。
-       | 正規化形式 ： NFC
-     - | 
-     - * 正規化結果が"モジﾓｼﾞ"となること。
-   * - | 2.3
-     - | 20X系
-     - | Normalizer#normalizeで、"モジﾓｼﾞ"を正規化。
-       | 正規化形式 ： NFKD
-     - | 
-     - * 正規化結果が"モシ\\u3099モシ\\u3099"となること。
-   * - | 2.4
-     - | 20X系
-     - | Normalizer#normalizeで、"モシ\\u3099ﾓｼﾞ"を正規化。
-       | 正規化形式 ： NFKC
-     - | 
-     - * 正規化結果が"モジモジ"となること。
-
-
-
-3. 独自実装したFullHalfConverterで、全角半角文字列変換を行う。
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-
-
-.. list-table::
-   :header-rows: 1
-   :widths: 5 5 30 20 20
-
-   * - 項番
-     - 観点
-     - 試験項目
-     - 試験条件
-     - 確認内容
-   * - | 3.1
      - | 20X系
      - | 独自実装したFullHalfConverterで、全パターンのの全角半角文字列変換。
      - * 独自実装のFullHalfConverterを作成すること。
@@ -677,37 +636,37 @@ terasoluna-gfw-string/String
      - 試験項目
      - 試験条件
      - 確認内容
-   * - | 4.1
+   * - | 3.1
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第1引数に空文字
      - * FullHalfPairsBuilder#pairメソッドの第1引数に空文字を指定すること。
      - * IllegalArgumentExceptionが発生すること。
-   * - | 4.2
+   * - | 3.2
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第1引数に nul
      - * FullHalfPairsBuilder#pairメソッドの第1引数に null を指定すること。
      - * IllegalArgumentExceptionが発生すること。
-   * - | 4.3
+   * - | 3.3
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第1引数に全角文字2文字
      - * FullHalfPairsBuilder#pairメソッドの第1引数に全角文字2文字を指定すること。
      - * IllegalArgumentExceptionが発生すること。
-   * - | 4.4
+   * - | 3.4
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第2引数に空文字
      - * FullHalfPairsBuilder#pairメソッドの第2引数に空文字を指定すること。
      - * IllegalArgumentExceptionが発生すること。
-   * - | 4.5
+   * - | 3.5
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第2引数に null
      - * FullHalfPairsBuilder#pairメソッドの第2引数に null を指定すること。
      - * IllegalArgumentExceptionが発生すること。
-   * - | 4.6
+   * - | 3.6
      - | 40X系
      - | FullHalfPairsBuilder#pairメソッド で エラー。
        | 第2引数に半角文字3文字
