@@ -230,3 +230,26 @@ Transaction token テスト
      - | jspに別途「_TRANSACTION_TOKEN」のnameを定義してJspExceptionとなること (この試験項目は作成中です)
      - * jspに別途「_TRANSACTION_TOKEN」のnameを定義している
      - * JspExceptionとなること 
+
+
+5. @TransactionTokenCheckのnamespace属性の指定
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 5.1
+     - | 20X系
+     - | BEGIN-IN-END (namespace属性を指定している)
+     - * RequestMapping用に三つのメソッドにTransactionTokenType　BEGIN,IN,ENDそれぞれが付けている
+     - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
+       * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
+       * ENDメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
+       * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
