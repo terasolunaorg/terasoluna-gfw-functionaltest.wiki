@@ -59,7 +59,7 @@ Transaction token テスト
      - 確認内容
    * - | 2.1 
      - | 20X系
-     - | BEGIN-IN-END (Namespace指定している)
+     - | BEGIN-IN-END (Namespace指定している - value属性)
      - * RequestMapping用に三つのメソッドにTransactionTokenType　BEGIN,IN,ENDそれぞれが付けている 
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
@@ -67,7 +67,7 @@ Transaction token テスト
        * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
    * - | 2.2 
      - | 20X系
-     - | BEGIN-IN-END (namespace属性を指定している)
+     - | BEGIN-IN-END (Namespace指定している - namespace属性)
      - * RequestMapping用に三つのメソッドにTransactionTokenType　BEGIN,IN,ENDそれぞれが付けている
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
