@@ -7,6 +7,7 @@ terasoluna-gfw-functional-test
    :maxdepth: 1
    :numbered:
 
+   [Codepoints]-Test-case-design-of-Codepoints.rst
    [Common]-Test-case-design-of-QueryEscapeUtils
    [Common]-Test-case-design-of-Sequencer
    [JodaTime]-Test-case-design-of-JodaTimeDateFactory
