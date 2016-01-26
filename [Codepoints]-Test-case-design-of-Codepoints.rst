@@ -205,13 +205,13 @@ CodePointsを使った文字種チェックテスト
       @ConsistOf(JIS_X_0213_Kanji.class)
       private String jisX0213Kanji;
   
-      @ConsistOf(NumberChars.class)              // STPS0128 の新規クラス
+      @ConsistOf(NumberChars.class)
       private String numberChars;
   
-      @ConsistOf(HiraganaKatakanaChars.class)    // STPS0129 の新規クラス
+      @ConsistOf(HiraganaKatakanaChars.class)
       private String hiraganaKatakanaChars;
   
-      @ConsistOf(KanaChars.class)                // STPS0130 の新規クラス
+      @ConsistOf(KanaChars.class)
       private String kanaChars;
 
   準備2． JavaBeanの各フィールドに対応する入力部品を作成する。
