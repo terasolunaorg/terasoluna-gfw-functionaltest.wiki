@@ -100,7 +100,7 @@ terasoluna-gfw-string/String
        - | )
      * - | 10
        - | ＊
-       - | *
+       - | \*
      * - | 11
        - | ＋
        - | +
@@ -259,7 +259,7 @@ terasoluna-gfw-string/String
        - | _
      * - | 63
        - | ｀
-       - | `
+       - | \`
      * - | 64
        - | ａ
        - | a
@@ -343,7 +343,7 @@ terasoluna-gfw-string/String
        - | 
      * - | 91
        - | ｜
-       - | |
+       - | \|
      * - | 92
        - | ｝
        - | }
