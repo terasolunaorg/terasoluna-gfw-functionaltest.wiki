@@ -1,6 +1,91 @@
 Tested Environment
 ================================================================================
 
+5.1.0.RELEASE  (2016-02-24)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 6.5 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 7.0.67
+     - PostgreSQL 9.4.5
+     - OpenJDK 7u91
+     - Firefox ESR 38 (38.5.0)
+   * - Tomcat 8.0.30
+     - PostgreSQL 9.4.5
+     - OpenJDK 8u65
+     - Firefox ESR 38 (38.5.0)
+   * - Tomcat 8.0.30
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u65
+     - Firefox ESR 38 (38.5.0)
+   * - WebLogic 12.2.1
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u65
+     - Firefox ESR 38 (38.5.0)
+   * - JBoss EAP 6.4.0.GA-CVE-2015-7501
+     - PostgreSQL 9.4.5
+     - OpenJDK 8u65
+     - Firefox ESR 38 (38.5.0)
+
+5.0.2.RELEASE  (2016-02-24)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 6.5 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 7.0.67
+     - PostgreSQL 9.4.5
+     - OpenJDK 7u91
+     - Firefox ESR 38 (38.5.0)
+   * - Tomcat 8.0.30
+     - PostgreSQL 9.4.5
+     - OpenJDK 8u65
+     - Firefox ESR 38 (38.5.0)
+   * - Tomcat 8.0.30
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u65
+     - Firefox ESR 38 (38.5.0)
+   * - WebLogic 12.2.1
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u65
+     - Firefox ESR 38 (38.5.0)
+
+1.0.4.RELEASE  (2016-02-24)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 6.5 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 8.0.30
+     - PostgreSQL 9.4.5
+     - OpenJDK 8u65
+     - Firefox ESR 38 (38.5.0)
+
 5.0.1.RELEASE  (2015-08-04)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS
