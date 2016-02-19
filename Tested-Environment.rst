@@ -36,7 +36,7 @@ Tested under the following combinations:
      - OpenJDK 8u65
      - Firefox ESR 38 (38.5.0)
 
-5.0.1.RELEASE  (2016-02-24)
+5.0.2.RELEASE  (2016-02-24)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS
   CentOS 6.5 64bit
