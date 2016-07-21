@@ -186,7 +186,7 @@ Transaction token テスト
      - | BEGIN-IN-(Browser Back)-KEEP
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,KEEPがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
-       * KEEPのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
+       * KEEPのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
        * INのついているメソッドの実行時にエラーが発生しないこと
        * BEGINのついているメソッドで作られたtransaction tokenと、KEEPのついているメソッドで作られたtransaction tokenの比較を行い、name、keyおよびvalueが一致すること
    * - | 2.19
