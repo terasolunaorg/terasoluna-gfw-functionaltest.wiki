@@ -183,23 +183,38 @@ Transaction token テスト
        * INのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
    * - | 2.18
      - | 20X系
+     - | BEGIN-IN-(Browser Back)-KEEP
+     - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,KEEPがそれぞれ付けている
+     - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
+       * KEEPのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
+       * INのついているメソッドの実行時にエラーが発生しないこと
+       * BEGINのついているメソッドで作られたtransaction tokenと、KEEPのついているメソッドで作られたtransaction tokenの比較を行い、name、keyおよびvalueが一致すること
+   * - | 2.19
+     - | 20X系
      - | BEGIN-IN-(Browser Back)-UPDATE
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,UPDATEがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * UPDATEのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * INのついているメソッドの実行時にエラーが発生しないこと
        * BEGINのついているメソッドで作られたtransaction tokenと、UPDATEのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.19
+   * - | 2.20
+     - | 40X系
+     - | BEGIN-IN-(Browser Back)-CHECK
+     - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,CHECKがそれぞれ付けている
+     - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
+       * INのついているメソッドの実行時にエラーが発生しないこと
+     - * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが一致していないのでtoken errorが発生する
+   * - | 2.21
      - | 40X系
      - | CHECK called without BEGIN (Token error since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType CHECKが付けている
      - * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが渡されていないのでtoken errorが発生する
-   * - | 2.20
+   * - | 2.22
      - | 40X系
      - | KEEP called without BEGIN (IllegalStateException since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType KEEPが付けている
      - * KEEPのついているメソッドに対するリクエストの呼び出しでトークンが渡されていないのでIllegalStateExceptionが発生する
-   * - | 2.21
+   * - | 2.23
      - | 40X系
      - | UPDATE called without BEGIN (IllegalStateException since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType KEEPが付けている
