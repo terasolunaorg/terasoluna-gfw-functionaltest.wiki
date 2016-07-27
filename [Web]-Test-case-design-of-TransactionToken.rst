@@ -59,40 +59,31 @@ Transaction token テスト
      - 確認内容
    * - | 2.1 
      - | 20X系
-     - | BEGIN-IN-CHECK-KEEP-UPDATE-END (Namespace指定している - value属性)
-     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,KEEP,UPDATE,ENDそれぞれを付けている
+     - | BEGIN-IN-CHECK-END (Namespace指定している - value属性)
+     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,ENDそれぞれを付けている
      - * BEGINのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * CHECKのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * KEEPのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * UPDATEのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * ENDのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
        * BEGINのついているメソッドで作られたtransaction tokenと、INのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-       * KEEPのついているメソッドで作られたtransaction tokenと、UPDATEのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
    * - | 2.2
      - | 20X系
-     - | BEGIN-IN-CHECK-KEEP-UPDATE-END (Namespace指定している - namespace属性)
-     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,KEEP,UPDATE,ENDそれぞれが付けている
+     - | BEGIN-IN-CHECK-END (Namespace指定している - namespace属性)
+     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,ENDそれぞれが付けている
      - * BEGINのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * CHECKのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * KEEPのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * UPDATEのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * ENDのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
        * BEGINのついているメソッドで作られたtransaction tokenと、INのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-       * KEEPのついているメソッドで作られたtransaction tokenと、UPDATEのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
    * - | 2.3
      - | 20X系
-     - | BEGIN-IN-CHECK-KEEP-UPDATE-END (Namespace指定していない - globalToken)
-     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,KEEP,UPDATE,ENDそれぞれが付けている
+     - | BEGIN-IN-CHECK-END (Namespace指定していない - globalToken)
+     - * RequestMapping用に六つのメソッドにTransactionTokenType　BEGIN,IN,CHECK,ENDそれぞれが付けている
      - * BEGINのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * ENDのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
        * CHECKのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * KEEPのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * UPDATEのついているメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * BEGINのついているメソッドで作られたtransaction tokenと、INのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-       * KEEPのついているメソッドで作られたtransaction tokenと、UPDATEのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
        * 作成されたtransaction tokenのnameは"globalToken"であること
    * - | 2.4 
      - | 20X系
@@ -176,49 +167,17 @@ Transaction token テスト
        * INのついているメソッドの実行時にエラーが発生しないこと
        * INのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
    * - | 2.17
-     - | 20X系
-     - | BEGIN-KEEP(File Download)-IN
-     - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,KEEP,INがそれぞれ付けている
-     - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
-       * INのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
-   * - | 2.18
-     - | 20X系
-     - | BEGIN-IN-(Browser Back)-KEEP
-     - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,KEEPがそれぞれ付けている
-     - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
-       * KEEPのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されていない）
-       * INのついているメソッドの実行時にエラーが発生しないこと
-       * BEGINのついているメソッドで作られたtransaction tokenと、KEEPのついているメソッドで作られたtransaction tokenの比較を行い、name、keyおよびvalueが一致すること
-   * - | 2.19
-     - | 20X系
-     - | BEGIN-IN-(Browser Back)-UPDATE
-     - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,UPDATEがそれぞれ付けている
-     - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
-       * UPDATEのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
-       * INのついているメソッドの実行時にエラーが発生しないこと
-       * BEGINのついているメソッドで作られたtransaction tokenと、UPDATEのついているメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.20
      - | 40X系
      - | BEGIN-IN-(Browser Back)-CHECK
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,CHECKがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドの実行時にエラーが発生しないこと
      - * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが一致していないのでtoken errorが発生する
-   * - | 2.21
+   * - | 2.18
      - | 40X系
      - | CHECK called without BEGIN (Token error since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType CHECKが付けている
      - * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが渡されていないのでtoken errorが発生する
-   * - | 2.22
-     - | 40X系
-     - | KEEP called without BEGIN (IllegalStateException since token not present)
-     - * メソッドの@TransactionTokenCheckにTransactionTokenType KEEPが付けている
-     - * KEEPのついているメソッドに対するリクエストの呼び出しでトークンが渡されていないのでIllegalStateExceptionが発生する
-   * - | 2.23
-     - | 40X系
-     - | UPDATE called without BEGIN (IllegalStateException since token not present)
-     - * メソッドの@TransactionTokenCheckにTransactionTokenType KEEPが付けている
-     - * KEEPのついているメソッドに対するリクエストの呼び出しでトークンが渡されていないのでIllegalStateExceptionが発生する
 
 
 
