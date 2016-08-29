@@ -19,7 +19,7 @@ Tested under the following combinations:
      - Message Queue
    * - Tomcat 7.0.70
      - PostgreSQL 9.5.3
-     - OpenJDK 8u91
+     - OpenJDK 7u101
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
      - ActiveMQ 5.12.3 
@@ -31,7 +31,7 @@ Tested under the following combinations:
      - ActiveMQ 5.12.3 
    * - Tomcat 8.0.36
      - Oracle 12.1.0.2.0
-     - Oracle JDK 8u91
+     - OpenJDK 8u91
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
      - ActiveMQ 5.12.3 
