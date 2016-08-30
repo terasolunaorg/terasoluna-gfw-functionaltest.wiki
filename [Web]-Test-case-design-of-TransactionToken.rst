@@ -172,7 +172,7 @@ Transaction token テスト
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,CHECKがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドの実行時にエラーが発生しないこと
-     - * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが一致していないのでtoken errorが発生する
+       * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが一致していないのでtoken errorが発生する
    * - | 2.18
      - | 40X系
      - | CHECK called without BEGIN (Token error since token not present)
