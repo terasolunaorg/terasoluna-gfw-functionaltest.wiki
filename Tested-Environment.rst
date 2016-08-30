@@ -63,37 +63,31 @@ Tested under the following combinations:
      - JDK
      - Web Browser
      - Mail Server
-     - Message Queue
    * - Tomcat 7.0.70
      - PostgreSQL 9.5.3
      - OpenJDK 7u101
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
    * - Tomcat 8.0.36
      - PostgreSQL 9.5.3
      - OpenJDK 8u91
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
    * - Tomcat 8.0.36
      - Oracle 12.1.0.2.0
      - OpenJDK 8u91
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
    * - WebLogic 12.2.1
      - Oracle 12.1.0.2.0
      - Oracle JDK 8u91
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
    * - JBoss EAP 6.4.0.GA-CVE-2015-7501
      - PostgreSQL 9.5.3
      - OpenJDK 8u91
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
 
 1.0.5.RELEASE  (2016-08-31)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -109,14 +103,10 @@ Tested under the following combinations:
      - RDBMS
      - JDK
      - Web Browser
-     - Mail Server
-     - Message Queue
    * - Tomcat 8.0.36
      - PostgreSQL 9.5.3
      - OpenJDK 8u91
      - Firefox ESR 38 (38.5.0)
-     - Postfix 2.6.6 + Dovecot 2.0.9 
-     - ActiveMQ 5.12.3 
 
 5.1.0.RELEASE  (2016-02-24)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
