@@ -274,13 +274,15 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * ログにINFOレベルのログが出力されていること。
    * - | 3.11 
      - | 50X系
-     - | **SystemException**
+     - | **java.lang.Errorのサブクラス**
        | 
        | 致命的エラー発生時の例外ハンドリングテスト
-       | ServiceクラスでAssertionErrorが発生した際にdefaultErrorViewに指定したシステムエラー画面に遷移するテスト
+       | ServiceクラスでAssertionErrorが発生した際にNestedServletExceptionをハンドリングし、
+       | defaultErrorViewに設定したシステムエラー画面に遷移するテスト
      - * ServiceでAssertionErrorを発生させる
        * SystemExceptionResolverのdefaultErrorViewに value="common/error/systemError"、defaultStatusCodeに value="500"を指定する
-     - * レスポンスコード 500が返却されていること
+     - * java.lang.ErrorをラップしたNestedServletExceptionをハンドリングできること
+       * レスポンスコード 500が返却されていること
        * defaultErrorViewに設定したシステムエラー画面に遷移すること
        * ログにERRORレベルのログが出力されていること
 
