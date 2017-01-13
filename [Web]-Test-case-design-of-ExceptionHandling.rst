@@ -272,19 +272,6 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * レスポンスコード 409が返却されていること
        * エラーコードをtokenError画面に引き継げていること
        * ログにINFOレベルのログが出力されていること。
-   * - | 3.11 
-     - | 50X系
-     - | **java.lang.Errorのサブクラス**
-       | 
-       | 致命的エラー発生時の例外ハンドリングテスト
-       | ServiceクラスでAssertionErrorが発生した際にNestedServletExceptionをハンドリングし、
-       | defaultErrorViewに設定したシステムエラー画面に遷移するテスト
-     - * ServiceでAssertionErrorを発生させる
-       * SystemExceptionResolverのdefaultErrorViewに value="common/error/systemError"、defaultStatusCodeに value="500"を指定する
-     - * java.lang.ErrorをラップしたNestedServletExceptionをハンドリングできること
-       * レスポンスコード 500が返却されていること
-       * defaultErrorViewに設定したシステムエラー画面に遷移すること
-       * ログにERRORレベルのログが出力されていること
 
 ----
 
@@ -314,6 +301,18 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * ログにERRORレベルのログが出力されていること
    * - | 4.2 
      - | 50X系
+     - | **ServletException(java.lang.Errorのサブクラス)**
+       | 
+       | 致命的エラー発生時のServletContainerによる例外ハンドリング
+       | ServiceクラスでAssertionErrorが発生した際に<error-page>に指定したパスに遷移するテスト
+     - * ServiceでAssertionErrorを発生させる
+       * spring-mvc.xmlのSystemExceptionResolverのpropertyに name="excludedExceptions"、value="org.springframework.web.util.NestedServletException"を指定する
+       * web.xmlの<error-page>のexception-typeに、javax.servlet.ServletExceptionを指定、locationに/WEB-INF/views/common/error/servletError.jspを指定する
+     - * SystemExceptionResolverでハンドリングされないこと
+       * error-pageに指定した、画面に遷移すること
+       * ログにERRORレベルのログが出力されていること
+   * - | 4.3 
+     - | 50X系
      - | **IndexOutOfBoundsException**
        | 
        | ServletContainerによる例外ハンドリング
@@ -323,7 +322,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * exceptionCodeResolverのexceptionMappingsにIndexOutOfBoundsException  value="w.xx.0011" を指定する
      - * error-pageに指定した、画面に遷移すること
        * ログにWARNレベルのログが出力されていること
-   * - | 4.3 
+   * - | 4.4 
      - | 50X系
      - | **IOException**
        | 
