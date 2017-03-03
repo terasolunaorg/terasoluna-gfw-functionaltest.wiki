@@ -65,18 +65,6 @@ Tested under the following combinations:
      - Firefox ESR 38 (38.5.0)
      - Postfix 2.10.1 + Dovecot 2.1.10
      - ActiveMQ 5.13.4
-   * - WebSphere traditional V9.0.0.1
-     - DB2 11.1.0.0
-     - IBM JDK8
-     - Firefox ESR 38 (38.5.0)
-     - Postfix 2.10.1 + Dovecot 2.1.10
-     - ActiveMQ 5.13.4
-   * - WebSphere LP V16.0.0.2
-     - DB2 11.1.0.0
-     - IBM JDK8
-     - Firefox ESR 38 (38.5.0)
-     - Postfix 2.10.1 + Dovecot 2.1.10
-     - ActiveMQ 5.13.4
 
 5.2.1.RELEASE  (2017-03-17)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
