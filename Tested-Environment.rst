@@ -1,6 +1,155 @@
 Tested Environment
 ================================================================================
 
+5.3.0.RELEASE  (2017-02-28)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 7.0.73
+     - PostgreSQL 9.6.1
+     - OpenJDK 7u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.0.39
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.0.39
+     - Oracle 12.1.0.2.0
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.5.9
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.5.9
+     - Oracle 12.1.0.2.0
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - WebLogic 12.2.1.2
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - JBoss EAP 6.4.0.GA-CVE-2015-7501
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - JBoss EAP 7.0.0
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - WebSphere traditional V9.0.0.1
+     - DB2 11.1.0.0
+     - IBM JDK8
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - WebSphere LP V16.0.0.2
+     - DB2 11.1.0.0
+     - IBM JDK8
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+
+5.2.1.RELEASE  (2017-02-28)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 7.0.73
+     - PostgreSQL 9.6.1
+     - OpenJDK 7u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.0.39
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.0.39
+     - Oracle 12.1.0.2.0
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.5.9
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - Tomcat 8.5.9
+     - Oracle 12.1.0.2.0
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+   * - WebLogic 12.2.1.2
+     - Oracle 12.1.0.2.0
+     - Oracle JDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+
+1.0.6.RELEASE  (2017-02-28)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+   * - Tomcat 8.0.39
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+
 5.2.0.RELEASE  (2016-08-31)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS
