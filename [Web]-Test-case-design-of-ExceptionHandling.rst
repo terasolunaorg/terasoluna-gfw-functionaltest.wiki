@@ -128,6 +128,19 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * 例外ハンドリングメソッドで遷移先を指定
        * HandlerExceptionResolverLoggingInterceptorのignoreExceptionsに上記例外を指定
      - * ログに出力されていないこと。
+   * - | 2.6 
+     - | 10X系
+     - | **試験用の独自例外**
+       |
+       | HandlerExceptionResolverLoggingInterceptorを拡張し、ログレベル判定ロジックを変更する事が可能であることのテスト
+       | ステータスコードに係らず、ERRORログが出力されること
+     - * Serviceクラスで例外をスローする。(メッセージはコード定義、スローする例外は任意)
+       * @ExceptionHandlerで上記例外を設定
+       * @ResponseStatus(HttpStatus.CONTINUE)を指定
+       * 例外ハンドリングメソッドで遷移先を指定
+       * HandlerExceptionResolverLoggingInterceptorを、ログレベルを常にERRORとするように拡張する。
+     - * ログにERRORレベルのログが出力されていること。
+       * 指定されたメッセージが出力されること。
 
 
 ----
@@ -321,7 +334,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * web.xmlの<error-page>のexception-typeに、java.lang.Exceptionを指定、locationに/WEB-INF/views/common/error/unhandledSystemError.htmlを指定する
        * exceptionCodeResolverのexceptionMappingsにIndexOutOfBoundsException  value="w.xx.0011" を指定する
      - * error-pageに指定した、画面に遷移すること
-       * ログにWARNレベルのログが出力されていること
+       * ログにERRORレベルのログが出力されていること
    * - | 4.4 
      - | 50X系
      - | **IOException**
@@ -355,6 +368,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        | カスタムExceptionLevelResolverでのPrefixによるログレベルの出力テスト(ExceptionLoggingFilter) 
      - * ExceptionLevelResolverを実装したカスタムクラスを作成(n=INFO、a=WARN、d=Error)
        * Taglib内で例外をスローする。(メッセージはコード定義(n.cc.0000)、スローする例外は任意)
+       * ExceptionLoggingFilterを、例外コードでログレベルを判定するように拡張する。
      - * ログにINFOレベルのログが出力されていること。
    * - | 5.2 
      - | 40X系
@@ -363,6 +377,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        | カスタムExceptionLevelResolverでのPrefixによるログレベルの出力テスト(ExceptionLoggingFilter) 
      - * ExceptionLevelResolverを実装したカスタムクラスを作成(n=INFO、a=WARN、d=Error)
        * Taglib内で例外をスローする。(メッセージはコード定義(a.cc.0000)、スローする例外は任意)
+       * ExceptionLoggingFilterを、例外コードでログレベルを判定するように拡張する。
      - * ログにWARNレベルのログが出力されていること。
    * - | 5.3 
      - | 40X系
@@ -371,6 +386,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        | カスタムExceptionLevelResolverでのPrefixによるログレベルの出力テスト(ExceptionLoggingFilter) 
      - * ExceptionLevelResolverを実装したカスタムクラスを作成(n=INFO、a=WARN、d=Error)
        * Taglib内で例外をスローする。(メッセージはコード定義(d.cc.0000)、スローする例外は任意)
+       * ExceptionLoggingFilterを、例外コードでログレベルを判定するように拡張する。
      - * ログにERRORレベルのログが出力されていること。
    * - | 5.4 
      - | 40X系
