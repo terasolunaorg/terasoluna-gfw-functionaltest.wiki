@@ -3,8 +3,6 @@ terasoluna-gfw-web/ExceptionHandling
 
 org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケージのテスト
 
-* 全体的な課題として、アプリケーションログ、監視ログの出力有無をチェックできていない
-
 例外ハンドリングテスト
 --------------------------------------------------------------------------------
 
