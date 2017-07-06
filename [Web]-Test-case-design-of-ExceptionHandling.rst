@@ -149,40 +149,40 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
    * - | 3.1 
      - | 50X系
      - | **SystemException**
-       | ExceptionLevelResolver(DefaultExceptionLevelResolver)と連携でINFOログが出力されることの確認のテスト
        | 
+       | SystemExceptionへのエラーコード指定に係らず、レスポンスコードによりログレベルが決定することの確認のテスト
        | SystemExceptionResolverを用いた例外ハンドリングのテスト(SystemExceptionのメッセージ指定)
      - * ServiceクラスでSystemExceptionにメッセージコード("i.xx.xxx")、メッセージを指定し、スローする。
-       * SystemExceptionResolverにdefaultErrorView、defaultStatusCodeが指定されていること
+       * SystemExceptionResolverにdefaultErrorView、defaultStatusCode("500")が指定されていること
      - * SystemExceptionResolverのdefaultErrorViewのシステムエラー画面に遷移すること
        * defaultStatusCodeがレスポンスコードとして返却されていること
        * SystemExceptionに設定したエラーコードをシステムエラー画面に引き継げていること(リクエストパラメータ)
        * SystemExceptionに設定したエラーコードをシステムエラー画面に引き継げていること(HTTPヘッダ)
-       * ログにINFOレベルのログが出力されていること。
+       * ログにERRORレベルのログが出力されていること。
    * - | 3.2 
      - | 50X系
      - | **SystemException**
-       | ExceptionLevelResolver(DefaultExceptionLevelResolver)と連携でWARNログが出力されることの確認のテスト
        | 
+       | SystemExceptionへのエラーコード指定に係らず、レスポンスコードによりログレベルが決定することの確認のテスト
        | SystemExceptionResolverを用いた例外ハンドリングのテスト(SystemExceptionのThrowableクラスを指定)
      - * ServiceクラスでSystemExceptionにメッセージコード("w.xx.xxx")、Throwableクラスを指定し、スローする。
-       * SystemExceptionResolverにdefaultErrorView、defaultStatusCodeが指定されていること
-     - * SystemExceptionResolverのdefaultErrorViewのシステムエラー画面に遷移すること
-       * defaultStatusCodeがレスポンスコードとして返却されていること
-       * SystemExceptionに設定したエラーコードをシステムエラー画面に引き継げていること
-       * ログにWARNレベルのログが出力されていること。
-   * - | 3.3 
-     - | 50X系
-     - | **SystemException**
-       | ExceptionLevelResolver(DefaultExceptionLevelResolver)と連携でERRORログが出力されることの確認のテスト
-       | 
-       | SystemExceptionResolverを用いた例外ハンドリングのテスト(SystemExceptionのメッセージ指定、Throwableクラスを指定)
-     - * ServiceクラスでSystemExceptionにメッセージコード("e.xx.xxx")、メッセージ、Throwableクラスを指定し、スローする。
-       * SystemExceptionResolverにdefaultErrorView、defaultStatusCodeが指定されていること
+       * SystemExceptionResolverにdefaultErrorView、defaultStatusCode("500")が指定されていること
      - * SystemExceptionResolverのdefaultErrorViewのシステムエラー画面に遷移すること
        * defaultStatusCodeがレスポンスコードとして返却されていること
        * SystemExceptionに設定したエラーコードをシステムエラー画面に引き継げていること
        * ログにERRORレベルのログが出力されていること。
+   * - | 3.3 
+     - | 50X系
+     - | **SystemException**
+       | 
+       | SystemExceptionへのエラーコード指定に係らず、レスポンスコードによりログレベルが決定することの確認のテスト
+       | SystemExceptionResolverを用いた例外ハンドリングのテスト(SystemExceptionのメッセージ指定、Throwableクラスを指定)
+     - * ServiceクラスでSystemExceptionにメッセージコード("e.xx.xxx")、メッセージ、Throwableクラスを指定し、スローする。
+       * SystemExceptionResolverにdefaultErrorView、defaultStatusCode("400")が指定されていること
+     - * SystemExceptionResolverのdefaultErrorViewのシステムエラー画面に遷移すること
+       * defaultStatusCodeがレスポンスコードとして返却されていること
+       * SystemExceptionに設定したエラーコードをシステムエラー画面に引き継げていること
+       * ログにWARNレベルのログが出力されていること。
    * - | 3.4 
      - | 50X系
      - | **SystemException**
@@ -271,7 +271,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
      - * exceptionMappingsで指定したresourceNotFoundErrorに遷移すること
        * レスポンスコード 409が返却されていること
        * エラーコードをtokenError画面に引き継げていること
-       * ログにINFOレベルのログが出力されていること。
+       * ログにWARNレベルのログが出力されていること。
 
 ----
 
@@ -387,7 +387,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        | 
        | trimLogMessageの無効化、logMessageFormatの差し替えのテスト(HandlerExceptionResolverLoggingInterceptor)
      - * ExceptionLoggerのプロパティにtrimLogMessage=false、logMessageFormat="[{0}][{1}]" を指定する
-       * Serviceクラスで独自例外をスローする。(メッセージはコード定義(e.xx.9999)、メッセージは(Error Message  )、スローする例外は任意)
+       * Serviceクラスで独自例外をスローする。(メッセージはコード定義(e.xx.9999)、メッセージは"5_5 Error "(末尾に半角スペースを付与)、スローする例外は任意。）対象の例外ハンドリング時に、レスポンスコード"300"を設定する。
      - * ログのメッセージに、[e.xx.9999][5_5 Error ] が出力されていること
        * ログにINFOレベルのログが出力されていること。
    * - | 5.6 
@@ -398,7 +398,9 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
      - * 例外 + メッセージでエラーコードを解決する、カスタムExceptionCodeResolverを実装し、
        * ExceptionCodeResolverにカスタムExceptionCodeResolverを指定する。
        * exceptionCodeResolverのexceptionMappingsに "上記例外+メッセージ" value="w.xx.0001" を指定する
-     - * ログにERRORレベルのログが出力されていること。
+       * 
+     - * ログのメッセージに、[w.xx.0001] 5_6 Error が出力されていること
+       * ログにERRORレベルのログが出力されていること。
 
 
 
@@ -417,7 +419,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
      - 試験条件
      - 確認内容
    * - | 6.1 
-     - | 30X系
+     - | 40X系
      - | **BusinessException**
        | 
        | Serviceの中でSharedServiceを呼び出して、SharedService内でBusinessExceptionをthrowして、
@@ -426,7 +428,7 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * Serviceクラスで例外をスローする。(メッセージはコード定義) 
      - * ログにWARNレベルのログが出力されていること。
    * - | 6.2 
-     - | 30X系
+     - | 40X系
      - | **BusinessException**
        | 
        | Serviceの中でSharedServiceを呼び出して、SharedService内でBusinessExceptionをthrowして、
