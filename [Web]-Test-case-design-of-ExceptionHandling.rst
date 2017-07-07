@@ -128,19 +128,6 @@ org.terasoluna.gfw.common.exception、org.terasoluna.gfw.web.exceptionパッケ�
        * 例外ハンドリングメソッドで遷移先を指定
        * HandlerExceptionResolverLoggingInterceptorのignoreExceptionsに上記例外を指定
      - * ログに出力されていないこと。
-   * - | 2.6 
-     - | 10X系
-     - | **試験用の独自例外**
-       |
-       | HandlerExceptionResolverLoggingInterceptorを拡張し、ログレベル判定ロジックを変更する事が可能であることのテスト
-       | ステータスコードに係らず、ERRORログが出力されること
-     - * Serviceクラスで例外をスローする。(メッセージはコード定義、スローする例外は任意)
-       * @ExceptionHandlerで上記例外を設定
-       * @ResponseStatus(HttpStatus.CONTINUE)を指定
-       * 例外ハンドリングメソッドで遷移先を指定
-       * HandlerExceptionResolverLoggingInterceptorを、ログレベルを常にERRORとするように拡張する。
-     - * ログにERRORレベルのログが出力されていること。
-       * 指定されたメッセージが出力されること。
 
 
 ----
