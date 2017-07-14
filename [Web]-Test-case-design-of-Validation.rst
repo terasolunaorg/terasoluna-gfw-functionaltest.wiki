@@ -178,6 +178,40 @@ Validation テスト
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
    * - | 3.5 
      - | 20X系
+     - | Compare.Operator.NOT_EQUALが有効に働くこと（正常）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.NOT_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に異なる値を入力する
+     - * 検証をパスすることを確認する
+   * - | 3.6 
+     - | 40X系
+     - | Compare.Operator.NOT_EQUALが有効に働くこと（検証エラー）
+     - * Integer型プロパティを持つクラスに `@Compare` を付与する
+     
+        .. code-block:: java
+        
+            @Compare(left = "left",
+                right = "right",
+                operator = Compare.Operator.NOT_EQUAL)
+            public class TestClass {
+                private Integer left;
+                private Integer right;
+            }
+     
+       * `left` と `right` に同一の値を入力する
+     - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
+   * - | 3.7 
+     - | 20X系
      - | Compare.Operator.GREATER_THANが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
      
@@ -193,7 +227,7 @@ Validation テスト
      
        * `left` に `right` より大きな値を入力する
      - * 検証をパスすることを確認する
-   * - | 3.6 
+   * - | 3.8 
      - | 40X系
      - | Compare.Operator.GREATER_THANが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -210,7 +244,7 @@ Validation テスト
      
        * `left` に `right` 以下の値を入力する
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
-   * - | 3.7 
+   * - | 3.9 
      - | 20X系
      - | Compare.Operator.GREATER_THAN_OR_EQUALが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -227,7 +261,7 @@ Validation テスト
      
        * `left` に `right` 以上の値を入力する
      - * 検証をパスすることを確認する
-   * - | 3.8 
+   * - | 3.10 
      - | 40X系
      - | Compare.Operator.GREATER_THAN_OR_EQUALが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -244,7 +278,7 @@ Validation テスト
      
        * `left` に `right` より小さな値を入力する
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
-   * - | 3.9 
+   * - | 3.11 
      - | 20X系
      - | Compare.Operator.LESS_THANが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -261,7 +295,7 @@ Validation テスト
      
        * `left` に `right` より小さな値を入力する
      - * 検証をパスすることを確認する
-   * - | 3.10 
+   * - | 3.12 
      - | 40X系
      - | Compare.Operator.LESS_THANが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -278,7 +312,7 @@ Validation テスト
      
        * `left` に `right` 以上の値を入力する
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
-   * - | 3.11 
+   * - | 3.13 
      - | 20X系
      - | Compare.Operator.LESS_THAN_OR_EQUALが有効に働くこと（正常）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -295,7 +329,7 @@ Validation テスト
      
        * `left` に `right` 以下の値を入力する
      - * 検証をパスすることを確認する
-   * - | 3.12 
+   * - | 3.14 
      - | 40X系
      - | Compare.Operator.LESS_THAN_OR_EQUALが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -312,7 +346,7 @@ Validation テスト
      
        * `left` に `right` より大きな値を入力する
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
-   * - | 3.13 
+   * - | 3.15 
      - | 40X系
      - | Compare.Node.PROPERTYが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
@@ -330,7 +364,7 @@ Validation テスト
      
        * `left` と `right` に異なる値を入力する
      - * 検証をパスせず、プロパティ `left` に対するエラーメッセージが表示されることを確認する
-   * - | 3.14 
+   * - | 3.16 
      - | 40X系
      - | Compare.Node.ROOT_BEANが有効に働くこと（検証エラー）
      - * Integer型プロパティを持つクラスに `@Compare` を付与する
