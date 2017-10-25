@@ -585,7 +585,7 @@ terasoluna-gfw-string/String
        - | ブ
        - | ﾌﾞ
      * - | 172
-       - | べ
+       - | ベ
        - | ﾍﾞ
      * - | 173
        - | ボ
