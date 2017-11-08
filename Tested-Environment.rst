@@ -1,6 +1,29 @@
 Tested Environment
 ================================================================================
 
+5.3.1.RELEASE  (2017-11-10)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 8.0.39
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+
 5.3.0.RELEASE  (2017-03-17)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS
