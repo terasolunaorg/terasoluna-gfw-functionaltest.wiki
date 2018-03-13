@@ -31,7 +31,7 @@ Tested under the following combinations:
      - ActiveMQ 5.14.5
    * - Tomcat 8.0.39
      - Oracle 12.1.0.2.0
-     - OracleDK 8u144
+     - OpenJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
@@ -43,13 +43,13 @@ Tested under the following combinations:
      - ActiveMQ 5.14.5
    * - Tomcat 8.5.20
      - Oracle 12.1.0.2.0
-     - OracleJDK 8u144
+     - OpenJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
    * - WebLogic 12.2.1.2
      - Oracle 12.1.0.2.0
-     - OracleJDK 8u144
+     - OracleJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
@@ -96,7 +96,7 @@ Tested under the following combinations:
      - ActiveMQ 5.14.5
    * - Tomcat 8.0.39
      - Oracle 12.1.0.2.0
-     - OracleDK 8u144
+     - OpenJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
@@ -108,13 +108,13 @@ Tested under the following combinations:
      - ActiveMQ 5.14.5
    * - Tomcat 8.5.20
      - Oracle 12.1.0.2.0
-     - OracleJDK 8u144
+     - OpenJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
    * - WebLogic 12.2.1.2
      - Oracle 12.1.0.2.0
-     - OracleJDK 8u144
+     - OracleJDK 8u151
      - Firefox ESR 38 (38.8.0)
      - Postfix 2.10.1 + Dovecot 2.2.10
      - ActiveMQ 5.14.5
