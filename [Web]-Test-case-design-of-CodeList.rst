@@ -295,7 +295,7 @@ SimpleI18nCodeListテスト
      - 確認内容
    * - | 11.1 
      - | 20X系
-     - | 言語のLocaleを指定する。
+     - | 言語のLocaleを指定し、対応する言語Localeのコードを表示する。
      - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
        * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
@@ -305,7 +305,7 @@ SimpleI18nCodeListテスト
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
    * - | 11.2 
      - | 20X系
-     - | 国のLocaleを指定する。
+     - | 国のLocaleを指定し、フォールバックされた言語Localeのコードを表示する。
      - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
        * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
@@ -315,7 +315,7 @@ SimpleI18nCodeListテスト
      - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。 
    * - | 11.3 
      - | 20X系
-     - | CodeListに定義されていないLocaleを指定する。
+     - | 定義されていないLocaleを指定し、フォールバックされたデフォルトLocaleのコードを表示する。
      - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
        * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
