@@ -249,10 +249,10 @@ SimpleI18nCodeListテスト
      - | rowsでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_01がrowsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_01を利用されている。
        * リクエストのLocaleはenにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
+       * SimpleI18nCodeListの設定でfallbackToの設定はen。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
    * - | 6.2 
@@ -260,9 +260,9 @@ SimpleI18nCodeListテスト
      - | rowsByCodeListでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_02がrowsByCodeListで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_02を利用されている。
-       * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
+       * SimpleI18nCodeListの設定でfallbackToの設定はen。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
@@ -271,9 +271,9 @@ SimpleI18nCodeListテスト
      - | columnsでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_03がcolumnsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_03を利用されている。
-       * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
+       * SimpleI18nCodeListの設定でfallbackToの設定はen。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
