@@ -248,8 +248,8 @@ SimpleI18nCodeListテスト
      - | 20X系
      - | rowsでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_01がrowsで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_01を利用されている。
        * リクエストのLocaleはenにしてある。
        * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
@@ -259,8 +259,8 @@ SimpleI18nCodeListテスト
      - | 20X系
      - | rowsByCodeListでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_02がrowsByCodeListで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_02を利用されている。
        * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
        * リクエストのLocaleはenにしてある。
@@ -270,8 +270,8 @@ SimpleI18nCodeListテスト
      - | 20X系
      - | columnsでCodeListオブジェクトを定義する。
      - * Bean定義ファイルにCL_CODELIST06_03がcolumnsで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」
-       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja_JP」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * JSPにCL_CODELIST06_03を利用されている。
        * SimpleI18nCodeListの設定でfallbackToの設定は行ってない。
        * リクエストのLocaleはenにしてある。
