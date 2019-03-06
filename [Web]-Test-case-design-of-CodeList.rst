@@ -308,36 +308,21 @@ SimpleI18nCodeListテスト
    * - | 11.2 
      - | 20X系
      - | 国のLocaleを指定し、対応する国Localeのコードを表示する。
-     - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
-       * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
-       * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
-       * fallbackToプロパティの設定は「ja」。
+     - * Bean定義ファイルにCL_CODELIST11が定義されている。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはfr_caにしてある。
      - * 確認画面のセレクトボックスに「étiquette1, étiquette2, étiquette3」を表示されることを確認する。
    * - | 11.3 
      - | 20X系
      - | 国のLocaleを指定し、フォールバックされた言語Localeのコードを表示する。
-     - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
-       * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
-       * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
-       * fallbackToプロパティの設定は「ja」。
+     - * Bean定義ファイルにCL_CODELIST11が定義されている。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはfr_frにしてある。
      - * 確認画面のセレクトボックスに「étiquette un, étiquette deux, étiquette trois」を表示されることを確認する。
    * - | 11.4 
      - | 20X系
      - | 定義されていないLocaleを指定し、フォールバックされたデフォルトLocaleのコードを表示する。
-     - * Bean定義ファイルにCL_CODELIST11がrowsで定義されている。
-       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
-       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
-       * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
-       * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
-       * fallbackToプロパティの設定は「ja」。
+     - * Bean定義ファイルにCL_CODELIST11が定義されている。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはdeにしてある。
      - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。
