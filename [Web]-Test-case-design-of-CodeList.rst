@@ -250,9 +250,9 @@ SimpleI18nCodeListテスト
      - * Bean定義ファイルにCL_CODELIST06_01がrowsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
        * JSPにCL_CODELIST06_01を利用されている。
        * リクエストのLocaleはenにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定はen。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
    * - | 6.2 
@@ -261,8 +261,8 @@ SimpleI18nCodeListテスト
      - * Bean定義ファイルにCL_CODELIST06_02がrowsByCodeListで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
        * JSPにCL_CODELIST06_02を利用されている。
-       * SimpleI18nCodeListの設定でfallbackToの設定はen。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
@@ -272,8 +272,8 @@ SimpleI18nCodeListテスト
      - * Bean定義ファイルにCL_CODELIST06_03がcolumnsで定義されている。
        * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
        * JSPにCL_CODELIST06_03を利用されている。
-       * SimpleI18nCodeListの設定でfallbackToの設定はen。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
        * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
@@ -301,9 +301,9 @@ SimpleI18nCodeListテスト
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
        * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
+       * fallbackToプロパティの設定は「ja」。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはenにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定はja。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
    * - | 11.2 
      - | 20X系
@@ -313,9 +313,9 @@ SimpleI18nCodeListテスト
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
        * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
+       * fallbackToプロパティの設定は「ja」。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはfr_caにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定はja。
      - * 確認画面のセレクトボックスに「étiquette1, étiquette2, étiquette3」を表示されることを確認する。
    * - | 11.3 
      - | 20X系
@@ -325,9 +325,9 @@ SimpleI18nCodeListテスト
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
        * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
+       * fallbackToプロパティの設定は「ja」。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはfr_frにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定はja。
      - * 確認画面のセレクトボックスに「étiquette un, étiquette deux, étiquette trois」を表示されることを確認する。
    * - | 11.4 
      - | 20X系
@@ -337,9 +337,9 @@ SimpleI18nCodeListテスト
        * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
        * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
        * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
+       * fallbackToプロパティの設定は「ja」。
        * JSPにCL_CODELIST11を利用されている。
        * リクエストのLocaleはdeにしてある。
-       * SimpleI18nCodeListの設定でfallbackToの設定はja。
      - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。
 
 
