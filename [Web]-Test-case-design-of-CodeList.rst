@@ -246,108 +246,97 @@ SimpleI18nCodeListテスト
      - 確認内容
    * - | 6.1 
      - | 20X系
-     - | CodeListはen、jp locale をrowsで定義する。画面のLocaleはenに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_01がWay1で定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
+     - | rowsでCodeListオブジェクトを定義する。
+     - * Bean定義ファイルにCL_CODELIST06_01がrowsで定義されている。
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
        * JSPにCL_CODELIST06_01を利用されている。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
+       * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
    * - | 6.2 
      - | 20X系
-     - | CodeListはen、jp locale をrowsで定義する。画面のLocaleはjpに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_01がWay1で定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_01を利用されている。
-       * リクエストのLocaleはjpにしてある。
-     - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。 
-   * - | 6.3
-     - | 20X系
-     - | CodeListはen、jp locale をrowsで定義する。画面のLocaleはfrに設定する。fallbackToの設定はしない。
-     - * Bean定義ファイルにCL_CODELIST06_01がWay1で定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_01を利用されている。
-       * CodeListInterceptorの設定でfallbackToの設定は行ってない。
-       * リクエストのLocaleはfr。
-     - * 確認画面のセレクトボックスにシステムのlocaleによって「ラベル1, ラベル2, ラベル3」が表示されることを確認する。 
-   * - | 6.4
-     - | 20X系
-     - | CodeListはen、jp locale をrowsで定義する。画面のLocaleはfrに設定する。fallbackToはenに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_01がWay1で定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_01を利用されている。
-       * CodeListInterceptorの設定でfallbackToの設定はen。
-       * リクエストのLocaleはfr。
-     - * 確認画面のセレクトボックスに「label1, label2, label3」が表示されることを確認する。
-   * - | 6.5
-     - | 20X系
-     - | CodeListはen、jp locale をrowsで定義する。画面のLocaleはcnに設定する。fallbackToはfrに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_01がWay1で定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_01を利用されている。
-       * CodeListInterceptorの設定でfallbackToの設定はfr。
-       * リクエストのLocaleはcn。
-     - * 確認画面に空のセレクトボックスが表示されることを確認する。
-   * - | 6.6
-     - | 20X系
-     - | CodeListはen、jp locale をrowsByCodeListで定義する。画面のLocaleはenに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_06がrowsByCodeListで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_06を利用されている。
+     - | rowsByCodeListでCodeListオブジェクトを定義する。
+     - * Bean定義ファイルにCL_CODELIST06_02がrowsByCodeListで定義されている。
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
+       * JSPにCL_CODELIST06_02を利用されている。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
-   * - | 6.7 
+       * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
+   * - | 6.3 
      - | 20X系
-     - | CodeListはen、jp locale をrowsByCodeListで定義する。画面のLocaleはjpに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_06がrowsByCodeListで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_06を利用されている。
-       * リクエストのLocaleはjpにしてある。
-     - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。 
-   * - | 6.8
-     - | 20X系
-     - | CodeListはen、jp locale をrowsByCodeListで定義する。画面のLocaleはfrに設定する。fallbackToの設定はしない。
-     - * Bean定義ファイルにCL_CODELIST06_06がrowsByCodeListで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_06を利用されている。
-       * CodeListInterceptorの設定でfallbackToの設定は行ってない。
-       * リクエストのLocaleはfr。
-     - * 確認画面のセレクトボックスにシステムのlocaleによって「ラベル1, ラベル2, ラベル3」が表示されることを確認する。
-   * - | 6.9
-     - | 20X系
-     - | CodeListはen、jp locale をcolumnsで定義する。画面のLocaleはenに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_09がcolumnsで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_09を利用されている。
+     - | columnsでCodeListオブジェクトを定義する。
+     - * Bean定義ファイルにCL_CODELIST06_03がcolumnsで定義されている。
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は「en」。
+       * JSPにCL_CODELIST06_03を利用されている。
        * リクエストのLocaleはenにしてある。
      - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
-   * - | 6.10 
+       * 「label1」を選択し、Submitボタンを押下時、次の画面で「key1」を表示されることを確認する。
+
+
+11.CodeListを画面に取得され、ロケールに応じたラベルが表示されることをテストする
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+
+.. list-table::
+   :header-rows: 1
+   :widths: 5 5 30 20 20
+
+   * - 項番
+     - 観点
+     - 試験項目
+     - 試験条件
+     - 確認内容
+   * - | 11.1 
      - | 20X系
-     - | CodeListはen、jp locale をcolumnsで定義する。画面のLocaleはjpに設定する。
-     - * Bean定義ファイルにCL_CODELIST06_09がcolumnsで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_09を利用されている。
-       * リクエストのLocaleはjpにしてある。
-     - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。 
-   * - | 6.11
+     - | 言語のLocaleを指定し、対応する言語Localeのコードを表示する。
+     - * Bean定義ファイルにCL_CODELIST11_01がrowsで定義されている。
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * 「fr」Localeのコード定義は「key1->étiquette un, key2->étiquette deux, key3->étiquette trois」。
+       * 「fr_ca」Localeのコード定義は「key1->étiquette1, key2->étiquette2, key3->étiquette3」。
+       * fallbackToプロパティの設定は「ja」。
+       * JSPにCL_CODELIST11_01を利用されている。
+       * リクエストのLocaleはenにしてある。
+     - * 確認画面のセレクトボックスに「label1, label2, label3」を表示されることを確認する。
+   * - | 11.2 
      - | 20X系
-     - | CodeListはen、jp locale をcolumnsで定義する。画面のLocaleはfrに設定する。fallbackToの設定はしない。
-     - * Bean定義ファイルにCL_CODELIST06_09がcolumnsで定義されている。
-       * 「en」Localeのコード定義は「Key1->label1, key2->label2, key3->label3」
-       * 「jp」Localeのコード定義は「Key1->ラベル1, key2->ラベル2, key3->ラベル3」
-       * JSPにCL_CODELIST06_09を利用されている。
-       * CodeListInterceptorの設定でfallbackToの設定は行ってない。
-       * リクエストのLocaleはfr。
-     - * 確認画面のセレクトボックスにシステムのlocaleによって「ラベル1, ラベル2, ラベル3」が表示されることを確認する。
+     - | 国のLocaleを指定し、対応する国Localeのコードを表示する。
+     - * Bean定義ファイルにCL_CODELIST11_01が定義されている。
+       * JSPにCL_CODELIST11_01を利用されている。
+       * リクエストのLocaleはfr_caにしてある。
+     - * 確認画面のセレクトボックスに「étiquette1, étiquette2, étiquette3」を表示されることを確認する。
+   * - | 11.3 
+     - | 20X系
+     - | 国のLocaleを指定し、フォールバックされた言語Localeのコードを表示する。
+     - * Bean定義ファイルにCL_CODELIST11_01が定義されている。
+       * JSPにCL_CODELIST11_01を利用されている。
+       * リクエストのLocaleはfr_frにしてある。
+     - * 確認画面のセレクトボックスに「étiquette un, étiquette deux, étiquette trois」を表示されることを確認する。
+   * - | 11.4 
+     - | 20X系
+     - | 定義されていないLocaleを指定し、fallbackToプロパティに指定されたLocaleのコードを表示する。
+     - * Bean定義ファイルにCL_CODELIST11_01が定義されている。
+       * JSPにCL_CODELIST11_01を利用されている。
+       * リクエストのLocaleはdeにしてある。
+     - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。
+   * - | 11.5 
+     - | 20X系
+     - | 定義されていないLocaleを指定し、フォールバックされたデフォルトLocaleのコードを表示する。
+     - * Bean定義ファイルにCL_CODELIST11_05がrowsで定義されている。
+       * 「en」Localeのコード定義は「key1->label1, key2->label2, key3->label3」。
+       * 「ja」Localeのコード定義は「key1->ラベル1, key2->ラベル2, key3->ラベル3」。
+       * fallbackToプロパティの設定は行われていない。
+       * JSPにCL_CODELIST11_05を利用されている。
+       * デフォルトロケールにja_JPを設定されている
+       * リクエストのLocaleはdeにしてある。
+     - * 確認画面のセレクトボックスに「ラベル1, ラベル2, ラベル3」を表示されることを確認する。
 
 
 CodeListInterceptorテスト
