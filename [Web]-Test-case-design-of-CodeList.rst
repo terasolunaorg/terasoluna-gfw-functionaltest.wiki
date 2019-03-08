@@ -439,46 +439,66 @@ ExistInCodeListテスト
        * 入力画面のForm beanのfieldの型はcharacterである。
      - * 入力画面で「a」を入力するとエラーが表示されないこと。「h」を入力するとエラーが表示されること
    * - | 8.3
+     - | 20X系
+     - | Fieldの型はNumberの場合。
+     - * Bean定義ファイルにNUMBER_CODELISTが定義されている
+       * NUMBER_CODELISTのfromプロパティのvalue属性の値は「1」。
+       * NUMBER_CODELISTのtoプロパティのvalue属性の値は「5」。
+       * NUMBER_CODELISTにvalueFormatプロパティの指定はない。
+       * 入力画面のForm beanのfieldに対して「@ExistInCodeList(codeListId = "NUMBER_CODELIST")」を使用する
+       * 入力画面のForm beanのfieldの型はIntegerである。
+     - * 入力画面で「5」を入力するとエラーが表示されないこと。「6」を入力するとエラーが表示されること
+   * - | 8.4
+     - | 20X系
+     - | Fieldの型はNumberで、NumberRangeCodeListにvalueFormatが指定されている場合。
+     - * Bean定義ファイルにNUMBER_FORMATTED_CODELISTが定義されている
+       * NUMBER_FORMATTED_CODELISTのfromプロパティのvalue属性の値は「1」。
+       * NUMBER_FORMATTED_CODELISTのtoプロパティのvalue属性の値は「5」。
+       * NUMBER_FORMATTED_CODELISTのvalueFormatプロパティのvalue属性の値が「%02d」。
+       * 入力画面のForm beanのfieldに対して「@ExistInCodeList(codeListId = "NUMBER_FORMATTED_CODELIST")」を使用する
+       * 入力画面のForm beanのfieldの型はLongである。
+     - * 入力画面で「5」を入力するとエラーが表示されないこと。「6」を入力するとエラーが表示されること
+   * - | 8.5
      - | 40X系
      - | 指定のCodeListが存在しない。
      - * 入力画面のForm beanのfieldに対して「@ExistInCodeList(codeListId = "WRONG_CODELIST")」を使用する
        * Bean定義ファイルにWRONG_CODELISTは存在しない。
      - * システムエラーが発生すること。
-   * - | 8.4
+   * - | 8.6
      - | 40X系
      - | メソッドに対してAnnotationを利用する。
-     - * ExistInCheckFormのitem4はJSPに使用する
-       * item4のgetterメソッドに対して@ExitInCodeListを使用する
+     - * ExistInCheckFormのitem6はJSPに使用する
+       * item6のgetterメソッドに対して@ExitInCodeListを使用する
      - * key1入力の場合エラーが発生しないこと。key5入力の場合「Does not exist in SAMPLE_CODELIST」が表示されること。
-   * - | 8.5
-     - | 20X系
-     - | @ExistInCodeListにカスタムメッセージを定義する。
-     - * ExistInCheckFormのitem5はJSPに使用する。
-       * @ExistInCodeList(codeListId = "SAMPLE_CODELIST", message = "This is a custom message notifying that value doesn't exist in sample codelist")をitem5に適用する。
-     - * key5入力の場合「This is a custom message notifying that value doesn't exist in sample codelist」が表示されること。
-   * - | 8.6
-     - | 20X系
-     - | Annotation-typeにExistInCodeListを利用する。
-     - * ExistInCheckFormのitem6はJSPに使用する。
-       * 
-       * @ExistInSampleCodeListをitem6に適用する。
-       * @ExistInSampleCodeListの定義に@ExistInCodeList(codeListId = "SAMPLE_CODELIST", message = "This message comes from extended codelist notifying that value doesn't exist in sample codelist")を使用する。
-     - * key5入力の場合「This message comes from extended codelist notifying that value doesn't exist in sample codelist」が表示されること。
    * - | 8.7
      - | 20X系
-     - | @ExistInCodeListにカスタムメッセージを複数定義する。
+     - | @ExistInCodeListにカスタムメッセージを定義する。
      - * ExistInCheckFormのitem7はJSPに使用する。
+       * @ExistInCodeList(codeListId = "SAMPLE_CODELIST", message = "This is a custom message notifying that value doesn't exist in sample codelist")をitem7に適用する。
+     - * key5入力の場合「This is a custom message notifying that value doesn't exist in sample codelist」が表示されること。
+   * - | 8.8
+     - | 20X系
+     - | Annotation-typeにExistInCodeListを利用する。
+     - * ExistInCheckFormのitem8はJSPに使用する。
+       * 
+       * @ExistInSampleCodeListをitem8に適用する。
+       * @ExistInSampleCodeListの定義に@ExistInCodeList(codeListId = "SAMPLE_CODELIST", message = "This message comes from extended codelist notifying that value doesn't exist in sample codelist")を使用する。
+     - * key5入力の場合「This message comes from extended codelist notifying that value doesn't exist in sample codelist」が表示されること。
+   * - | 8.9
+     - | 20X系
+     - | @ExistInCodeListにカスタムメッセージを複数定義する。
+     - * ExistInCheckFormのitem9はJSPに使用する。
        * Bean定義ファイルにSAMPLE_CODELISTが定義されていること。
        * SAMPLE_CODELISTに「Key1->label1, key2->label2, key3->label3」の定義があること。
        * Bean定義ファイルにSAMPLE_MULTIPLE_CODELISTが定義されていること。
        * SAMPLE_MULTIPLE_CODELISTに「Key1->label1, key4->label4, key5->label5」の定義があること。
-       * @ExistInCodeListをitem7に適用する。
+       * @ExistInCodeListをitem9に適用する。
        * @ExistInCodeListの定義に複数@ExistInCodeListを使用する。 
      - * 「key1」を入力した場合エラーが発生しないこと。
        * 「key2」を入力した場合SAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
        * 「key4」を入力した場合SAMPLE_CODELISTのエラーが発生すること。
        * 「key6」を入力した場合SAMPLE_CODELISTとSAMPLE_MULTIPLE_CODELISTのエラーが発生すること。
-   * - | 8.8
+   * - | 8.10
      - | 20X系
      - | パラメータに対してAnnotationを利用する。
      - * CodeListFormのitem1はJSPに使用する。
