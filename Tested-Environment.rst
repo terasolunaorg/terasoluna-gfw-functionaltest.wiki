@@ -99,49 +99,49 @@ Tested under the following combinations:
      - OpenJDK 7u191
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - Tomcat 8.0.53
      - PostgreSQL 9.6.10
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - Tomcat 8.0.53
      - Oracle 12.2.0.1.0
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - Tomcat 8.5.40
      - PostgreSQL 9.6.10
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - Tomcat 8.5.40
      - Oracle 12.2.0.1.0
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - WebLogic 12.2.1.3
      - Oracle 12.2.0.1.0
      - OracleJDK 8u172
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - JBoss EAP 6.4.0
      - PostgreSQL 9.6.10
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
    * - JBoss EAP 7.2.0
      - PostgreSQL 9.6.10
      - OpenJDK 8u161
      - Firefox ESR 38 (38.8.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
-     - ActiveMQ 5.15.3
+     - ActiveMQ 5.14.5
 
 5.4.1.RELEASE  (2018-3-16)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
