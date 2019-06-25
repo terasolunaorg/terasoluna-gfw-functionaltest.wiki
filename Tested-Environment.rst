@@ -67,7 +67,7 @@ Tested under the following combinations:
      - ActiveMQ 5.15.3
    * - Tomcat 9.0.10
      - Oracle 18.3.0.0.0
-     - OpenJDK 11.0.2
+     - OracleJDK 11.0.2
      - Firefox ESR 60 (60.3.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
      - ActiveMQ 5.15.3
