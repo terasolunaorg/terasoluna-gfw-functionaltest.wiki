@@ -47,6 +47,12 @@ Tested under the following combinations:
      - Firefox ESR 60 (60.3.0)
      - Postfix 3.2.2 + Dovecot 2.3.1
      - ActiveMQ 5.15.3
+   * - WebLogic 12.2.1.3
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u172
+     - Firefox ESR 60 (60.3.0)
+     - Postfix 3.2.2 + Dovecot 2.3.1
+     - ActiveMQ 5.15.3
    * - JBoss EAP 7.2.0
      - PostgreSQL 10.2
      - OpenJDK 8u161
