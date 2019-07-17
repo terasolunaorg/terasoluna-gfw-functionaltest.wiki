@@ -36,7 +36,6 @@ Redirectのテスト
      - | ログインフォームのhiddenの"redirectTo"にサイト外の絶対パスを設定し、ログインすると404エラーになること。
      - * JSPの"redirectTo"のhidden項目に外部の存在しないURLを定義する。
      - * ログイン後404エラーになることを確認する。
-       * TODO-NOTE: https://criad-sdwb.x-network.jp/trac/terasolunaglobal/ticket/387/
          If a URL shorted than the context-root is specified, StringIndexOutOfBoundsException occurs. Hence this test is done by specifying a longer external URL (http://www.google.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa). 
    * - | 1.4
      - | 20X系
@@ -77,7 +76,7 @@ Redirectのテスト
        * 拡張RedirectStrategyのアクセス許可外部サイトのWhite Listとして「http://terasolunaorg.github.io」を指定する。
        * listWithLinkInWhiteList.jspにredirectToのhidden項目を定義する。value値はログイン後遷移先URL(http://terasolunaorg.github.io)を指定する。
        * loginWithWhiteList.jspにredirectToのhidden tagを定義する。value値はRequestから取得したredirectToを指定する。
-     - * egg.nttdata.co.jpに遷移したことを確認する。
+     - * http://terasolunaorg.github.ioに遷移したことを確認する。
    * - | 2.2 
      - | 40X系
      - | RedirectAuthenticationHandlerを拡張して登録した特定の外部サイト以外のサイトにアクセスできないこと。
