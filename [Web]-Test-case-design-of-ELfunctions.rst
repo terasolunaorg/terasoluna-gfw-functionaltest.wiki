@@ -226,7 +226,7 @@ EL式の出力テスト
      - | JavaBeanがクエリ表示されることを確認するテスト
      - * 出力値(JavaBean)をf:query()で出力する
        * 出力するJavaBeanの値は任意、型は以下のパターンを設定する
-       * String、List<String>、boolean、int、java.util.Date
+       * String、List<String>、Boolean、int、java.util.Date
        * 検索フォーム + PaginationTag を使用
      - * クエリ形式(&Key=Value)で表示されること
    * - | 6.4
@@ -234,7 +234,7 @@ EL式の出力テスト
      - | JavaBeanがクエリ表示されることを確認するテスト(値=null)
      - * 出力値(JavaBean)をf:query()で出力する
        * 出力するJavaBeanの値はNULL、型は以下のパターンを設定する。
-       * String、List<String>、java.util.Date
+       * String、List<String>、Boolean、java.util.Date
        * 検索フォーム + PaginationTag を使用
      - * クエリ形式(&Key=Value)で表示されること
    * - | 6.5
