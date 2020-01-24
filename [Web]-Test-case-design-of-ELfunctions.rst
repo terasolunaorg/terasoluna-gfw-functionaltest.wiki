@@ -225,7 +225,7 @@ EL式の出力テスト
      - | 20X系
      - | JavaBeanがクエリ表示されることを確認するテスト
      - * 出力値(JavaBean)をf:query()で出力する
-       * 出力するJavaBeanの値は任意、型は以下のパターンを設定する
+       * 出力するJavaBeanの値はBoolean型はtrue及びfalse、他の型は任意、型は以下のパターンを設定する
        * String、List<String>、Boolean、int、java.util.Date
        * 検索フォーム + PaginationTag を使用
      - * クエリ形式(&Key=Value)で表示されること
