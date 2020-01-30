@@ -225,8 +225,8 @@ EL式の出力テスト
      - | 20X系
      - | JavaBeanがクエリ表示されることを確認するテスト
      - * 出力値(JavaBean)をf:query()で出力する
-       * 出力するJavaBeanの値は任意、型は以下のパターンを設定する
-       * String、List<String>、boolean、int、java.util.Date
+       * 出力するJavaBeanの値はBoolean型はtrue及びfalse、他の型は任意、型は以下のパターンを設定する
+       * String、List<String>、Boolean、int、java.util.Date
        * 検索フォーム + PaginationTag を使用
      - * クエリ形式(&Key=Value)で表示されること
    * - | 6.4
@@ -234,7 +234,7 @@ EL式の出力テスト
      - | JavaBeanがクエリ表示されることを確認するテスト(値=null)
      - * 出力値(JavaBean)をf:query()で出力する
        * 出力するJavaBeanの値はNULL、型は以下のパターンを設定する。
-       * String、List<String>、java.util.Date
+       * String、List<String>、Boolean、java.util.Date
        * 検索フォーム + PaginationTag を使用
      - * クエリ形式(&Key=Value)で表示されること
    * - | 6.5
@@ -267,7 +267,9 @@ EL式の出力テスト
      - | 20X系
      - | ネストしたJavaBeanのクエリパラメータが遷移先ページへ適切にバインドされることを確認するテスト
      - * JavaBeanのフィールドの型は以下のパターンを設定する
-       * String,Integer
+       * String,Integer,Boolean
+       * Boolean型は以下の値を設定する
+       * true,false,null
        * 入力フォームからパラメータを送信し、フォームオブジェクトに値をバインド
        * t:paginationを使用してページ遷移（フォームオブジェクトにバインドされた値をf:query()でクエリ化）
      - * 遷移先ページに元のパラメータが引き継がれ、formにバインドされていること
