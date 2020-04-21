@@ -32,10 +32,10 @@ Redirectのテスト
        * SpringSecurityの設定で、全てのリクエストに対する<sec:form-login>の"default-target-url"属性に「/」を指定する。
      - * ログイン後、"default-target-url"属性に指定した「/」（コンテキストルート）に遷移したことを確認する。
    * - | 1.3
-     - | 40X系
-     - | ログインフォームのhiddenの"redirectTo"にサイト外の絶対パスを設定し、ログインすると404エラーになること。
-     - * JSPの"redirectTo"のhidden項目に外部の存在しないURLを定義する。
-     - * ログイン後404エラーになることを確認する。
+     - | 20X系
+     - | デフォルトの設定では、外部サイトの絶対URLを設定した場合でも、外部サイトにリダイレクトされず、アプリ内にリダイレクトすること。
+     - * JSPの"redirectTo"のhidden項目に外部のURLを定義する。
+     - * アプリ内のページに遷移することを確認する。
          If a URL shorted than the context-root is specified, StringIndexOutOfBoundsException occurs. Hence this test is done by specifying a longer external URL (http://www.google.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa). 
    * - | 1.4
      - | 20X系
