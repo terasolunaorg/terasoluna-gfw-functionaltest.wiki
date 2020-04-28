@@ -34,9 +34,9 @@ Redirectのテスト
    * - | 1.3
      - | 20X系
      - | ログインフォームのhiddenの"redirectTo"にサイト外の絶対パスを設定し、ログインするとアプリ内にリダイレクトすること。
-     - * JSPの"redirectTo"のhidden項目に外部のURLを定義する。
-     - * アプリ内のページに遷移することを確認する。
-         If a URL shorted than the context-root is specified, StringIndexOutOfBoundsException occurs. Hence this test is done by specifying a longer external URL (http://www.google.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa). 
+     - * JSPの"redirectTo"のhidden項目に外部のURLで、サーブレットのコンテキストパスを含むURL／含まないURLそれぞれを定義する。
+     - * コンテキストパスを含むURLを定義した場合、"redirectTo"で指定したURLのうち、サーブレットのコンテキストパス以降のパスに遷移すること。
+       * コンテキストパスを含まないURLを定義した場合、Firefox、Chromeでは「コンテキストルート＋ログインリクエストURLのパス最下部」に遷移すること。
    * - | 1.4
      - | 20X系
      - | SpringSecurityを利用したredirect先のhidden項目をデフォルトの"redirectTo"から変更した値でリダイレクトによって画面遷移すること。
