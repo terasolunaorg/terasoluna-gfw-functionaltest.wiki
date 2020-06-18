@@ -512,7 +512,7 @@ PaginationTag出力テスト
      - * previousLinkがprevになっていること
        * nextLinkがnextになっていること
 
-18. outerElementのclass指定
+18. outerElement、innerElementのclass指定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
@@ -529,7 +529,13 @@ PaginationTag出力テスト
      - | outerElementClassを指定して、<ul>タグに、classを追加できることのテスト
      - * Pageオブジェクトのページ数が3
        * outerElementClass="rightPosition"を指定
-     - * <ul> タグのclassに、右の位置に指定されていること
+     - * <ul> タグのclassに"rightPosition"が設定され、右の位置に指定されていること
+   * - | 18.2 
+     - | 20X系
+     - | innerElementClassを指定して、選択可能な<li>タグに、classを追加できることのテスト
+     - * Pageオブジェクトのページ数が3
+       * innerElementClass="enable"を指定
+     - * <li> タグのclassに"enable"が設定され、文字が大きく表示されていること
 
 19. CSSによるスタイル変更
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
