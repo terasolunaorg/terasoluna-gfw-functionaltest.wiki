@@ -6,7 +6,10 @@ Tested Environment
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 We set up these environments on containers by Docker.
 
-OS
+Host OS:
+  Red Hat Enterprise Linux 7.7 64bit
+
+Container OS:
   Red Hat Enterprise Linux 7.6 64bit
 
 Tested under the following combinations:
