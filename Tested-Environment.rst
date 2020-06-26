@@ -4,6 +4,8 @@ Tested Environment
 
 5.6.0.RELEASE  (2020-6-30)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+We set up these environments on containers by Docker.
+
 OS
   Red Hat Enterprise Linux 7.6 64bit
 
