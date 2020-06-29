@@ -29,13 +29,13 @@ Tested under the following combinations:
      - Message Queue
    * - Tomcat 9.0.30
      - PostgreSQL 11.5
-     - Open JDK 8u232
+     - Red Hat OpenJDK 8u232
      - Firefox ESR 68 (68.2.0)
      - Postfix 3.4.7 + Dovecot 2.3.7
      - ActiveMQ 5.15.11
    * - Tomcat 9.0.30
      - PostgreSQL 11.5
-     - OpenJDK 11.0.5
+     - Red Hat OpenJDK 11.0.5
      - Firefox ESR 68 (68.2.0)
      - Postfix 3.4.7 + Dovecot 2.3.7
      - ActiveMQ 5.15.11
@@ -59,7 +59,7 @@ Tested under the following combinations:
      - ActiveMQ 5.15.11
    * - JBoss EAP 7.2.0
      - PostgreSQL 11.5
-     - OpenJDK 11.0.5
+     - Red Hat OpenJDK 11.0.5
      - Firefox ESR 68 (68.2.0)
      - Postfix 3.4.7 + Dovecot 2.3.7
      - ActiveMQ 5.15.11
