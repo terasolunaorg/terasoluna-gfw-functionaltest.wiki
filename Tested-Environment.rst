@@ -4,9 +4,7 @@ Tested Environment
 
 5.6.0.RELEASE  (2020-6-30)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-We set up these environments on containers by Docker.
-
-The OS of the host and Docker container are as follows:
+Tested on the following Docker environments:
 
 .. list-table::
    :header-rows: 1
