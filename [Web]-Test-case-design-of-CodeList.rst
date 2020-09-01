@@ -506,6 +506,12 @@ ExistInCodeListテスト
        * CL_CODELIST08_08に「Key1->label1, key2->label2」の定義がある。
        * Serviceインターフェースのメソッドのパラメータに対して「@ExistInCodeList(codeListId = "CL_CODELIST08_08")」を使用する。
      - * key1入力の場合エラーが発生しないこと。key5入力の場合「Does not exist in CL_CODELIST08_08」が表示されること。
+   * - | 8.11
+     - | 40X系
+     - | 日本語ロケールを指定した場合に、日本語メッセージが表示されること（検証エラー）
+     - * 8.1と同様
+       * LocaleResolverを利用して日本語ロケールに変更する
+     - * 日本語エラーメッセージが表示されること
      
 
 
