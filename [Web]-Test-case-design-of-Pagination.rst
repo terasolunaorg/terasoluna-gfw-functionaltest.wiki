@@ -512,7 +512,7 @@ PaginationTag出力テスト
      - * previousLinkがprevになっていること
        * nextLinkがnextになっていること
 
-18. outerElement、innerElementのclass指定
+18. outerElement、innerElement、pageLinkのclass指定
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
@@ -536,6 +536,12 @@ PaginationTag出力テスト
      - * Pageオブジェクトのページ数が3
        * innerElementClass="enable"を指定
      - * <li> タグのclassに"enable"が設定され、文字が大きく表示されていること
+   * - | 18.3 
+     - | 20X系
+     - | anchorClassを指定して、<a>タグに、classを追加できることのテスト
+     - * Pageオブジェクトのページ数が3
+       * anchorClass="link"を指定
+     - * <a> タグのclassに"link"が設定されていること
 
 19. CSSによるスタイル変更
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

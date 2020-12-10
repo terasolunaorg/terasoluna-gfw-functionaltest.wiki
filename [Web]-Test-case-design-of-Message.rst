@@ -76,32 +76,56 @@ MessagePanelTag出力テスト
      - * "Hello World!!"が表示されていること
        * <div>タグのクラスに "alert alert-danger" が指定されていること
    * - | 1.8 
+     - | 20X系
+     - | StandardResultMessageTypeの確認(primary) でtypeを設定した場合のメッセージ表示テスト
+     - * ResultMessagesにprimaryで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
+     - * "Hello World!!"が表示されていること
+       * <div>タグのクラスに "alert alert-primary" が指定されていること
+   * - | 1.9 
+     - | 20X系
+     - | StandardResultMessageTypeの確認(secondary) でtypeを設定した場合のメッセージ表示テスト
+     - * ResultMessagesにsecondaryで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
+     - * "Hello World!!"が表示されていること
+       * <div>タグのクラスに "alert alert-secondary" が指定されていること
+   * - | 1.10 
+     - | 20X系
+     - | StandardResultMessageTypeの確認(light) でtypeを設定した場合のメッセージ表示テスト
+     - * ResultMessagesにlightで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
+     - * "Hello World!!"が表示されていること
+       * <div>タグのクラスに "alert alert-light" が指定されていること
+   * - | 1.11 
+     - | 20X系
+     - | StandardResultMessageTypeの確認(dark) でtypeを設定した場合のメッセージ表示テスト
+     - * ResultMessagesにdarkで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
+     - * "Hello World!!"が表示されていること
+       * <div>タグのクラスに "alert alert-dark" が指定されていること
+   * - | 1.12 
      - | 40X系
      - | BusinessExceptionをスローした場合のメッセージ表示テスト
      - * BusinessExceptionにerrorで指定し、"Error Message!!" を設定する
      - * "Error Message!!" が表示されていること
        * <div>タグのクラスに "alert alert-error" が指定されていること
-   * - | 1.9 
+   * - | 1.13 
      - | 20X系
      - | ResultMessageを使用するメッセージ表示のテスト
      - * ResultMessagesにResultMessageをsuccessで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
      - * "Hello World!!"が表示されていること
-   * - | 1.10
+   * - | 1.14
      - | 20X系
      - | 置換パラメータの埋め込み確認
      - * ResultMessagesにResultMessageをsuccessで指定し、表示メッセージには、埋め込み文字に"Terasoluna" を指定し、messageSourceで読み込まれたコードを設定する。"Hello {0}!!"
      - * "Hello Terasoluna!!"が表示されていること
-   * - | 1.11
+   * - | 1.15
      - | 20X系
      - | ResultMessageを使用した、置換パラメータの埋め込み確認
      - * ResultMessagesにResultMessageをsuccessで指定し、表示メッセージには、埋め込み文字に"Terasoluna" を指定し、messageSourceで読み込まれたコードを設定する。"Hello {0}!!"
      - * "Hello Terasoluna!!"が表示されていること
-   * - | 1.12
+   * - | 1.16
      - | 20X系
      - | ResultMessageにmessageSourceで読み込まれたコード、デフォルトメッセージを設定した場合のテスト
      - * ResultMessagesをsuccessで指定し、ResultMessageには、messageSourceで読み込まれたコード（値："Hello World!!"）、デフォルトメッセージに"Terasoluna !!" を指定する。
      - * "Hello World!!"が表示されていること
-   * - | 1.13
+   * - | 1.17
      - | 20X系
      - | ResultMessageにmessageSourceで読み込まれていないコード、デフォルトメッセージを設定した場合のテスト
      - * ResultMessagesをsuccessで指定し、ResultMessageには、messageSourceで読み込まれていないコード、デフォルトメッセージに"Terasoluna !!" を指定する。
