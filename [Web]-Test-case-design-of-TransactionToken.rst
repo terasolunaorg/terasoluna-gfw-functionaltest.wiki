@@ -93,19 +93,13 @@ Transaction token テスト
        * ENDメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
    * - | 2.5 
      - | 20X系
-     - | BEGIN-IN-TransactionTokenContext経由破棄
-     - * RequestMapping用に二つのメソッドにTransactionTokenType　BEGIN,INそれぞれが付けている 
-     - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
-       * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
-   * - | 2.6 
-     - | 20X系
      - | BEGIN-IN-IN(Redo)-IN-END
      - * RequestMapping用に四つのメソッドにTransactionTokenType　BEGIN,IN,IN,ENDそれぞれが付けている。INが付けているメソッド一つはRedo(戻る)用のメソッドである。 
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * ENDメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
        * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.7 
+   * - | 2.6 
      - | 20X系
      - | BEGIN(Input Error)-BEGIN-IN
      - * RequestMapping用に二つのメソッドにTransactionTokenType　BEGIN,INそれぞれが付けている 
@@ -113,67 +107,67 @@ Transaction token テスト
        * 入力チェックエラーを解決してもう一度リクエストを出したらレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、nameは一致し、key、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.8 
+   * - | 2.7 
      - | 20X系
      - | BEGIN-END (Business Error) 
      - * RequestMapping用に二つのメソッドにTransactionTokenType　BEGIN,ENDそれぞれが付けている 
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * ENDメソッドに対するリクエストの処理でエラーが発生してもレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていないこと（破棄されている）
-   * - | 2.9 
+   * - | 2.8 
      - | 20X系
      - | BEGIN-IN-TransactionTokenContext経由破棄(Business Error)  
      - * RequestMapping用に二つのメソッドにTransactionTokenType　BEGIN,INそれぞれが付けている 
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストの処理でエラーが発生してもレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（破棄されていない。更新されている）
        * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.10 
+   * - | 2.9 
      - | 40X系
      - | IN called without BEGIN (Token error since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType INが付けている 
      - * INメソッドに対するリクエストの呼び出しでトークンが渡されていないのでtoken errorが発生されている
-   * - | 2.11 
+   * - | 2.10 
      - | 40X系
      - | BEGIN-IN-(Browser Back)-IN (Token error due to Token mismatch)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,INがそれぞれ付けている
      - * INメソッドに対するリクエストが完了したらBrowserのBackを押してまたサブミットするとtoken errorが発生されている
-   * - | 2.12 
+   * - | 2.11 
      - | 40X系
      - | BEGIN-IN (Token error due to Token mismatch)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType INが付けている
          INの着いているメソッドにリクエストしてからブラウザバックで戻り、もう一度同じリクエストをする。
      - * INメソッドに対するリクエストの呼び出しで渡されたトークンが一致していないのでtoken errorが発生されている
-   * - | 2.13 
+   * - | 2.12 
      - | 40X系
      - | END called without BEGIN (Token error since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType ENDが付けている
      - * ENDメソッドに対するリクエストの呼び出しでトークンが渡されていないのでtoken errorが発生されている
-   * - | 2.14 
+   * - | 2.13 
      - | 40X系
      - | BEGIN-END (Token error due to Token mismatch)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,ENDがそれぞれ付けている
      - * ENDメソッドに対するリクエストの呼び出しで渡されたトークンが一致していないのでtoken errorが発生されている
-   * - | 2.15 
+   * - | 2.14 
      - | 20X系
      - | BEGIN-IN
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,ENDがそれぞれ付けている
      - * BEGINメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INメソッドに対するリクエストのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
        * BEGINメソッドで作られたtransaction tokenと、INメソッドで作られたtransaction tokenの比較を行い、name、keyは一致し、valueは一致していないこと(特定部分のみ更新されていること)
-   * - | 2.16
+   * - | 2.15
      - | 20X系
      - | BEGIN-CHECK(File Download)-IN
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,CHECK,INがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドの実行時にエラーが発生しないこと
        * INのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（更新されている）
-   * - | 2.17
+   * - | 2.16
      - | 40X系
      - | BEGIN-IN-(Browser Back)-CHECK
      - * メソッドの@TransactionTokenCheckにTransactionTokenType BEGIN,IN,CHECKがそれぞれ付けている
      - * BEGINのついているメソッドのレスポンスにhidden項目「_TRANSACTION_TOKEN」が入っていること（作成されている）
        * INのついているメソッドの実行時にエラーが発生しないこと
        * CHECKのついているメソッドに対するリクエストの呼び出しでトークンが一致していないのでtoken errorが発生する
-   * - | 2.18
+   * - | 2.17
      - | 40X系
      - | CHECK called without BEGIN (Token error since token not present)
      - * メソッドの@TransactionTokenCheckにTransactionTokenType CHECKが付けている
