@@ -51,13 +51,7 @@ MessagePanelTag出力テスト
      - * ResultMessagesにinfoで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!" 
      - * "Hello World!!"が表示されていること
        * <div>タグのクラスに "alert alert-info" が指定されていること
-   * - | 1.5.1
-     - | 20X系
-     - | StandardResultMessageTypeの確認(warn) でtypeを設定した場合のメッセージ表示テスト
-     - * ResultMessagesにwarnで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
-     - * "Hello World!!"が表示されていること
-       * <div>タグのクラスに "alert alert-warn" が指定されていること
-   * - | 1.5.2 
+   * - | 1.5 
      - | 20X系
      - | StandardResultMessageTypeの確認(warning) でtypeを設定した場合のメッセージ表示テスト
      - * ResultMessagesにwarningで指定し、表示メッセージは、messageSourceで読み込まれたコードを設定する。"Hello World!!"
