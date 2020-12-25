@@ -2,6 +2,126 @@ Tested Environment
 ================================================================================
 
 
+5.6.1.RELEASE  (2020-12-25)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested on the following Docker environments:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Host OS
+     - Container OS
+   * - Red Hat Enterprise Linux 7.7 64bit
+     - Red Hat Enterprise Linux 7.6 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 8u232
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u231
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - WebLogic 12.2.1.4
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u231
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - JBoss EAP 7.2.0
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+
+5.5.2.RELEASE  (2020-12-25)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested on the following Docker environments:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Host OS
+     - Container OS
+   * - Red Hat Enterprise Linux 7.7 64bit
+     - Red Hat Enterprise Linux 7.6 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 8u232
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u231
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - Tomcat 9.0.30
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - WebLogic 12.2.1.4
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u231
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+   * - JBoss EAP 7.2.0
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+
 5.6.0.RELEASE  (2020-6-30)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested on the following Docker environments:
