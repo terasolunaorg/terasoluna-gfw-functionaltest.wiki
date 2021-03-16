@@ -193,6 +193,8 @@ PaginationTag出力テスト
    * - | 4.3 
      - | 20X系
      - | maxDisplayCountがブランクの場合、ナンバーリンクが表示されていないことのテスト
+       | サーバ毎に挙動が異なりWeblogicで試験が失敗するため@Ignoreを付けている。その他のサーバで実施する際には@Ignoreを外す必要がある
+       | https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/issues/924 で改善する予定
      - * Pageオブジェクトのページ数が30
        * maxDisplayCount="" を指定
      - * nextLink、firstLink、previousLink、lastLinkのみの表示になっていること
