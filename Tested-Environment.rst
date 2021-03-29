@@ -1,6 +1,143 @@
 Tested Environment
 ================================================================================
 
+5.7.0.RELEASE  (2021-03-31)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested on the following Docker environments:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Host OS
+     - Container OS
+   * - Red Hat Enterprise Linux 7.7 64bit
+     - Red Hat Enterprise Linux 8.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 8u272
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u271
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - WebLogic 14.1.1.0.0
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u271
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - WebLogic 14.1.1.0.0
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - JBoss EAP 7.3.0
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 8u272
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - JBoss EAP 7.3.0
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+
+5.6.2.RELEASE  (2021-03-31)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested on the following Docker environments:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Host OS
+     - Container OS
+   * - Red Hat Enterprise Linux 7.7 64bit
+     - Red Hat Enterprise Linux 8.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 8u272
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u271
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - Tomcat 9.0.41
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - WebLogic 12.2.1.4
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u271
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - JBoss EAP 7.2.0
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 8u272
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+   * - JBoss EAP 7.2.0
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
 
 5.6.1.RELEASE  (2020-12-25)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
