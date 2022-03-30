@@ -1,6 +1,66 @@
 Tested Environment
 ================================================================================
 
+5.7.1.RELEASE  (2022-03-31)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested on the following Docker environments:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Host OS
+     - Container OS
+   * - Red Hat Enterprise Linux 7.7 64bit
+     - Red Hat Enterprise Linux 8.4 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.55
+     - PostgreSQL 13.5
+     - Red Hat OpenJDK 8u312
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+   * - Tomcat 9.0.55
+     - PostgreSQL 13.5
+     - Red Hat OpenJDK 11.0.13
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+   * - Tomcat 9.0.55
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u311
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+   * - Tomcat 9.0.55
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.13
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+   * - WebLogic 14.1.1.0.0
+     - Oracle 19.3.0.0.0
+     - OracleJDK 8u311
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+   * - WebLogic 14.1.1.0.0
+     - Oracle 19.3.0.0.0
+     - OracleJDK 11.0.13
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+
 5.7.0.RELEASE  (2021-03-31)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested on the following Docker environments:
