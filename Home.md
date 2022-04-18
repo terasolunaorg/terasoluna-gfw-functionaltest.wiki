@@ -1,1 +1,0 @@
-Welcome to the terasoluna-gfw-functionaltest wiki!
