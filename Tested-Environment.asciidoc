@@ -1,5 +1,131 @@
 = Tested Environment
 
+== 5.10.0.RELEASE (2025-03-31)
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 9.5 64bit
+| Red Hat Enterprise Linux 9.5 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 10.1.33
+| PostgreSQL 16.6
+| Red Hat OpenJDK 17.0.13
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ Artemis 2.37.0
+
+| Tomcat 10.1.33
+| PostgreSQL 16.6
+| Red Hat OpenJDK 21.0.5
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ Artemis 2.37.0
+
+| Tomcat 10.1.33
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 17.0.13
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ Artemis 2.37.0
+
+| Tomcat 10.1.33
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 21.0.5
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ Artemis 2.37.0
+
+|===
+
+== 5.7.4.RELEASE (2025-03-31)
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 9.5 64bit
+| Red Hat Enterprise Linux 9.5 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 9.0.97
+| PostgreSQL 16.6
+| Red Hat OpenJDK 1.8.0.432
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| PostgreSQL 16.6
+| Red Hat OpenJDK 11.0.25
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| PostgreSQL 16.6
+| Red Hat OpenJDK 17.0.13
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| PostgreSQL 16.6
+| Red Hat OpenJDK 21.0.5
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 1.8.0.432
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 11.0.25
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 17.0.13
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+| Tomcat 9.0.97
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 21.0.5
+| Firefox ESR 128 (128.6)
+| Postfix 3.9.0 + Dovecot 2.3.21.1
+| ActiveMQ 5.16.7
+
+|===
+
 == 5.9.0.RELEASE (2024-03-29)
 
 Tested on the following Docker environments:
@@ -70,14 +196,14 @@ Tested under the following combinations:
 
 | Tomcat 9.0.82
 | PostgreSQL 15.4
-| Red Hat Open JDK 1.8.0.392
+| Red Hat OpenJDK 1.8.0.392
 | Firefox ESR 115
 | Postfix 3.8.3 + Dovecot 2.3.21
 | ActiveMQ 5.16.7
 
 | Tomcat 9.0.82
 | PostgreSQL 15.4
-| Red Hat Open JDK 11.0.21
+| Red Hat OpenJDK 11.0.21
 | Firefox ESR 115
 | Postfix 3.8.3 + Dovecot 2.3.21
 | ActiveMQ 5.16.7
@@ -98,14 +224,14 @@ Tested under the following combinations:
 
 | Tomcat 9.0.82
 | Oracle 23.0
-| Red Hat Open JDK 1.8.0.392
+| Red Hat OpenJDK 1.8.0.392
 | Firefox ESR 115
 | Postfix 3.8.3 + Dovecot 2.3.21
 | ActiveMQ 5.16.7
 
 | Tomcat 9.0.82
 | Oracle 23.0
-| Red Hat Open JDK 11.0.21
+| Red Hat OpenJDK 11.0.21
 | Firefox ESR 115
 | Postfix 3.8.3 + Dovecot 2.3.21
 | ActiveMQ 5.16.7
@@ -1128,7 +1254,7 @@ Tested under the following combinations:
 
 |===
 
-5.4.1.RELEASE (2018-3-16)
+== 5.4.1.RELEASE (2018-3-16)
 
 [cols="100d"]
 |===
