@@ -5,20 +5,3 @@
 == 検証環境
 
 * https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/Tested-Environment[Tested-Environment]
-
-== 試験項目
-
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BCodepoints%5D-Test-case-design-of-Codepoints[[Codepoints\] Test case design of Codepoints]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BCommon%5D-Test-case-design-of-QueryEscapeUtils[[Common\] Test case design of QueryEscapeUtils]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BCommon%5D-Test-case-design-of-Sequencer[[Common\] Test case design of Sequencer]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BJodaTime%5D-Test-case-design-of-JodaTimeDateFactory[[JodaTime\] Test case design of JodaTimeDateFactory]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BString%5D-Test-case-design-of-String[[String\] Test case design of String]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-CodeList[[Web\] Test case design of CodeList]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-Download[[Web\] Test case design of Download]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-ELfunctions[[Web\] Test case design of ELfunctions]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-ExceptionHandling[[Web\] Test case design of ExceptionHandling]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-Logging[[Web\] Test case design of Logging]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-Message[[Web\] Test case design of Message]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-Pagination[[Web\] Test case design of Pagination]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-TransactionToken[[Web\] Test case design of TransactionToken]
-* https://github.com/terasolunaorg/terasoluna-gfw-functionaltest/wiki/%5BWeb%5D-Test-case-design-of-Validation[[Web\] Test case design of Validation]
