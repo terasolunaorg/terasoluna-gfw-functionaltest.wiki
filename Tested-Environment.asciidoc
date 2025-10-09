@@ -1683,7 +1683,7 @@ Tested under the following combinations:
 
 Tested under the following combinations:
 
-[cols="15d,15d,15d,20d,20d,15d"]
+[cols="25d,25d,25d,25"]
 |===
 | Application Server | RDBMS | JDK | Web Browser
 
