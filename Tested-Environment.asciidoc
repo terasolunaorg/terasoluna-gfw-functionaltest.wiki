@@ -1,5 +1,103 @@
 = Tested Environment
 
+== 5.11.0.RELEASE (2026-03-31)
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 9.6 64bit
+| Red Hat Enterprise Linux 9.6 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 11.0.15
+| PostgreSQL 18.1
+| Red Hat OpenJDK 17.0.17
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+| Tomcat 11.0.15
+| PostgreSQL 18.1
+| Red Hat OpenJDK 21.0.9
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+| Tomcat 11.0.15
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 17.0.17
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+| Tomcat 11.0.15
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 21.0.9
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+|===
+
+== 5.10.1.RELEASE (2026-03-31)
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 9.6 64bit
+| Red Hat Enterprise Linux 9.6 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 10.1.50
+| PostgreSQL 18.1
+| Red Hat OpenJDK 17.0.17
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+| Tomcat 10.1.50
+| PostgreSQL 18.1
+| Red Hat OpenJDK 21.0.9
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+| Tomcat 10.1.50
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 17.0.17
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+| Tomcat 10.1.50
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 21.0.9
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+|===
+
 == 5.10.0.RELEASE (2025-03-31)
 
 Tested on the following Docker environments:
