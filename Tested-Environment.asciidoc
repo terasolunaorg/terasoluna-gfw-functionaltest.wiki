@@ -49,6 +49,98 @@ Tested under the following combinations:
 
 |===
 
+=== add 2026/12
+
+JDK 25 での動作を確認しました。
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 10.2 64bit
+| Red Hat Enterprise Linux 10.2 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 11.0.15
+| PostgreSQL 18.1
+| Red Hat OpenJDK 25.0.4
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+| Tomcat 11.0.15
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 25.0.4
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.43.0
+
+|===
+
+[[notes-on-running-with-jdk-25]]
+==== Notes on Running with JDK 25
+
+- Maven versionの警告 +
+  Maven3.9.9以前のバージョンでは、以下の警告が表示されます。 +
+  Mavenを3.9.10以降に更新してください。
+
+  WARNING: A restricted method in java.lang.System has been called
+  WARNING: java.lang.System::load has been called by org.fusesource.jansi.internal.JansiLoader in an unnamed module (file:/maven/apache-maven-3.9.9/lib/jansi-2.4.1.jar)
+  WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+  WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+  WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+  WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/opt/maven/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar)
+  WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+  WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+- Maven Compiler Pluginの設定 +
+  terasoluna-gfw-parentではMaven Compiler Pluginの<source>および<target>に17が設定されています。 +
+  この設定のままJava 25でコンパイルすると、以下の警告が出力されます。
+
++
+[source,text]
+----
+[WARNING] システムモジュール・モジュール・パスが-source 17と一緒に設定されていません
+----
+
++
+この状態となる場合、コンパイルはJava25で実行されますが、クラスファイルがJava17向け（クラスバージョン61）となります。 +
+そのため、実行環境がJava17の場合、Java25のAPIが解決できずに実行時エラーとなります。
+
++
+この不整合状態を回避するため、アプリケーション側でMaven Compiler Pluginの<source>および<target>に25を設定してterasoluna-gfw-parentの設定を上書きしてください。（本設定は5.12.0.RELEASEで改善する予定です。）
+
++
+[source,xml]
+----
+<plugin>
+  <groupId>org.apache.maven.plugins</groupId>
+  <artifactId>maven-compiler-plugin</artifactId>
+  <configuration>
+    <source>25</source>
+    <target>25</target>
+  </configuration>
+</plugin>
+----
+
+- Java 23で古いロケールデータプロバイダのCOMPATとJREが削除された +
+  Java 23で古いロケールデータプロバイダのCOMPATとJREが削除されました。これにより、 https://terasolunaorg.github.io/guideline/5.11.0.RELEASE/ja/Appendix/Java17Settings.html#change-default-locale-data-from-java9[guideline] に記載している以下のオプションを設定していた場合、``COMPAT``は設定されず``CLDR``のみが設定されます。
+
+  java.locale.providers=COMPAT,CLDR,SPI
+
++
+``CLDR``に切り替わることで、表示形式が変更される可能性があります。``CLDR``に関する情報は https://cldr.unicode.org/[こちら] を参照してください。
+
 == 5.10.1.RELEASE (2026-03-31)
 
 Tested on the following Docker environments:
@@ -97,6 +189,46 @@ Tested under the following combinations:
 | ActiveMQ Artemis 2.40.0
 
 |===
+
+=== add 2026/12
+
+Validated the operation for JDK 25.
+
+Tested on the following Docker environments:
+
+[cols="50d,50d"]
+|===
+| Host OS | Container OS
+
+| Red Hat Enterprise Linux 10.2 64bit
+| Red Hat Enterprise Linux 10.2 64bit
+
+|===
+
+Tested under the following combinations:
+
+[cols="15d,15d,15d,20d,20d,15d"]
+|===
+| Application Server | RDBMS | JDK | Web Browser | Mail Server | Message Queue
+
+| Tomcat 10.1.50
+| PostgreSQL 18.1
+| Red Hat OpenJDK 25.0.4
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+| Tomcat 10.1.50
+| Oracle 23.6.0.24.10
+| Red Hat OpenJDK 25.0.4
+| Firefox ESR 140 (140.7)
+| Postfix 3.10.5 + Dovecot 2.4.2
+| ActiveMQ Artemis 2.40.0
+
+|===
+
+JDK 25 usage notes are described in <<notes-on-running-with-jdk-25,Notes on Running with JDK 25>>.
+
 
 == 5.10.0.RELEASE (2025-03-31)
 
